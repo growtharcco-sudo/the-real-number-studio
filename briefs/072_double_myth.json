@@ -1,0 +1,120 @@
+{
+ "id": "072_double_myth",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Myth vs Math",
+ "speed": 1.08,
+ "keywords": [
+  "double",
+  "myth",
+  "growth",
+  "trick",
+  "rule of 72",
+  "faster"
+ ],
+ "beats": [
+  {
+   "say": "Everyone thinks ten percent a year doubles your money in ten years. Wrong. It's faster.",
+   "cap": "Everyone thinks 10% a year doubles your money in 10 years. Wrong. It's faster.",
+   "pause": 0.35,
+   "show": {
+    "kind": "hook",
+    "big": "10 yrs?",
+    "sub": "to double at 10% a year",
+    "date": "Myth vs Math",
+    "color": "red",
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "The myth: ten percent of a hundred is ten. Ten years, two hundred. Right?",
+   "cap": "The myth: 10% of $100 is $10. Ten years, $200. Right?",
+   "pause": 0.3,
+   "show": {
+    "kind": "facts",
+    "label": "the myth:",
+    "lines": [
+     "$100, +$10 a year",
+     "10 years = $200?"
+    ],
+    "pose": "think"
+   }
+  },
+  {
+   "say": "Nope. Growth grows on growth. After ten years, a hundred dollars becomes about two hundred fifty-nine.",
+   "cap": "Nope. Growth grows on growth. After 10 years, $100 becomes about $259.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "$100 after 10 years at 10%:",
+    "value": 259.37,
+    "decimals": 2,
+    "prefix": "$",
+    "note": "not $200!",
+    "color": "blue",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "So how long to double? Seven point three years. Quick trick: seventy-two divided by the rate gets you close.",
+   "cap": "So how long to double? 7.3 years. Quick trick: 72 divided by the rate gets you close.",
+   "pause": 0.35,
+   "show": {
+    "kind": "number",
+    "label": "doubling at 10% a year:",
+    "value": 7.3,
+    "decimals": 1,
+    "suffix": " yrs",
+    "note": "rule of 72: 72/10 = 7.2",
+    "color": "red",
+    "pose": "cheer"
+   }
+  },
+  {
+   "say": "The real number isn't ten years. It's seven point three. Hypothetical maths, before fees and taxes. Follow for more.",
+   "cap": "The real number isn't 10 years. It's 7.3. Hypothetical maths, before fees and taxes. Follow for more.",
+   "pause": 0.45,
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "$100 at 10% a year:",
+     "10 years = $259.37,",
+     "doubles in 7.27 years.",
+     "Hypothetical, no fees/tax."
+    ],
+    "pose": "point"
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "10% a year doubles money in?",
+  "big": "7.3 yrs",
+  "sub": "not 10 years",
+  "date": "Myth vs Math · compound maths",
+  "big_color": "red",
+  "big_size": 170
+ },
+ "sources": [
+  {
+   "claim": "Python, Nov 29, 2026 IST: 100 x 1.10^10 = 259.37; years to double at 10% = ln(2) / ln(1.10) = 7.27; rule of 72: 72 / 10 = 7.2. Hypothetical constant 10% yearly return, compounded yearly, no fees or taxes.",
+   "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+  },
+  {
+   "claim": "Investor.gov (SEC) glossary entry for the Rule of 72 (page loaded Nov 29, 2026 IST).",
+   "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/rule-72"
+  }
+ ],
+ "post": {
+  "post_at": "2026-11-30T08:00:00+05:30",
+  "instagram_caption": "10% a year doubles your money in 10 years? The maths says 7.3.\n\nSimple thinking says $100 earning 10% a year gains $10 a year, so $200 after 10 years. But each year's growth also grows. At a constant 10% a year, compounded yearly, $100 becomes about $259 after 10 years and doubles in about 7.3 years. The rule of 72 gets you close: 72 divided by 10 is 7.2. This is hypothetical maths, before fees and taxes, not a promised return.\n\nDid you know the rule of 72?\n\nSource: our own calculation (compound growth). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#compoundinterest #personalfinance #moneytips #financialliteracy #therealnumber",
+  "youtube_title": "10% a Year Doubles Your Money in 7.3 Years, Not 10",
+  "youtube_description": "Hypothetical maths: at a constant 10% a year, compounded yearly, $100 becomes about $259.37 after 10 years and doubles in about 7.27 years, not 10. The rule of 72 (72 divided by the rate) gives 7.2 years. Before fees and taxes; not a promised return. Calculated Nov 29, 2026. Education only, not financial advice. AI narration.\n\nSources: Investor.gov compound interest calculator https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator · Investor.gov glossary https://www.investor.gov/introduction-investing/investing-basics/glossary/rule-72\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#compoundinterest #personalfinance #moneytips",
+  "youtube_tags": [
+   "rule of 72",
+   "compound interest",
+   "double your money",
+   "money myths",
+   "the real number"
+  ]
+ }
+}
