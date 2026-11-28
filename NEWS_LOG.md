@@ -15,3 +15,4 @@
 2026-11-23 19:46 IST | breaking | 061_huang_reinstated | Huang reinstated as Nvidia CEO; shares +25%+ premarket
 2026-11-25 02:17 IST | news | 063_sanofi_insmed | Sanofi buys Insmed for $41B, 46% premium
 2026-11-27 02:16 IST | news | 067_tariffs_14 | US proposes Section 301 tariffs on 14 economies
+2026-11-29 02:17 IST | news | 071_best_week_catch | S&P 500 +5.6%, best week since April 2025
