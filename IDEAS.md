@@ -9,7 +9,6 @@ payment, Binance hack, Oct 2026 Nasdaq wipeout.
 ## Open ideas
 | Series | Hook | Lead number | Check against |
 |---|---|---|---|
-| $1,000 Then | $1,000 in Amazon in 1997 | ~$3.4M (price moves) | Amazon IR split history + close |
 | $1,000 Then | $1,000 with Buffett in 1965 | 5,502,284% vs 39,054% S&P | Berkshire annual letter (latest) |
 | The Real Cost | Same debt, paid off 15 years faster | $200/month: 33 months, ~$1,486 interest | compute (state APR + rule) |
 | Crypto, Clearly | Crypto thieves stole $2.7B in one year | 2025 total | Chainalysis / TRM report |
@@ -39,3 +38,6 @@ India Edition: at most 1 in 7 posts.
 | The Real Cost | Black Friday: $149,000 spent online a second | $12.9B Adobe forecast / 86,400 s | queued 066_black_friday_second (2026-11-27 08:00 IST) |
 | Money Machine (India Edition) | Only 39.7% of money in Indian banks is insured | Rs 5 lakh limit; 97.4% of accounts fully covered (DICGC AR 2025-26) | queued 068_india_deposit_cover (2026-11-28 08:00 IST) |
 | The Collapse | GameStop +2,700% in under 3 weeks, then -86% | $483 intraday Jan 28, 2021; 122.97% short interest (SEC staff report) | queued 069_gamestop_hype (2026-11-28 22:00 IST) |
+| $1,000 Then | $1,000 in Amazon's 1997 IPO: about $3.39M | $18 IPO, x240 splits, $254.12 close (Nov 27, 2026) | queued 073_amazon_1997 (2026-11-30 22:00 IST) |
+| Crypto Clearly | $3.4B of crypto stolen in 2025, Bybit ~44% | Chainalysis via The Block (Dec 18, 2025) | queued 070_crypto_heist_2025 (2026-11-29 08:00 IST) |
+| Myth vs Math | 10% a year doubles in 7.3 years, not 10 | ln2/ln1.1 = 7.27 | queued 072_double_myth (2026-11-30 08:00 IST) |

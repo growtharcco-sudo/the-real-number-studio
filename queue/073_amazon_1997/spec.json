@@ -1,0 +1,510 @@
+{
+ "id": "073_amazon_1997",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "$1,000 Then",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "caption_keywords": [
+  "Amazon",
+  "IPO",
+  "split",
+  "bookstore",
+  "shares",
+  "times"
+ ],
+ "phrases": [
+  {
+   "say": "May fifteenth, nineteen ninety-seven. An online bookstore sells its shares to the public at eighteen dollars each.",
+   "cap": "May 15, 1997. An online bookstore sells its shares to the public at $18 each.",
+   "pause": 0.35
+  },
+  {
+   "say": "Put in one thousand dollars, and you get about fifty-five and a half shares. Of a bookstore. Bold.",
+   "cap": "Put in $1,000, and you get about 55.5 shares. Of a bookstore. Bold.",
+   "pause": 0.3
+  },
+  {
+   "say": "Then Amazon split its stock. Two for one, three for one, two for one again, and in twenty twenty-two, twenty for one.",
+   "cap": "Then Amazon split its stock. 2-for-1, 3-for-1, 2-for-1 again, and in 2022, 20-for-1.",
+   "pause": 0.3
+  },
+  {
+   "say": "So every IPO share became two hundred forty. Wait for the total.",
+   "cap": "So every IPO share became 240. Wait for the total.",
+   "pause": 0.3
+  },
+  {
+   "say": "So your fifty-five and a half shares are now about thirteen thousand three hundred thirty-three.",
+   "cap": "So your 55.5 shares are now about 13,333.",
+   "pause": 0.3
+  },
+  {
+   "say": "On November twenty-seventh, Amazon closed at two hundred fifty-four dollars and twelve cents.",
+   "cap": "On November 27, Amazon closed at $254.12.",
+   "pause": 0.3
+  },
+  {
+   "say": "So that thousand dollars would be worth about three point three nine million. Past results don't guarantee future ones.",
+   "cap": "So that $1,000 would be worth about $3.39 million. Past results don't guarantee future ones.",
+   "pause": 0.35
+  },
+  {
+   "say": "The real number isn't one thousand dollars. It's three thousand three hundred eighty-eight times. Follow for more.",
+   "cap": "The real number isn't $1,000. It's about 3,388 times. Follow for more.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "$18",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "Amazon's IPO price",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "May 15, 1997 · Amazon IR",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "$1,000 at $18 buys (shares):",
+     "y": 370,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 55.56,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 2,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 1,
+     "id": "n1"
+    },
+    {
+     "type": "underline",
+     "of": "n1",
+     "color": "blue",
+     "at": 1,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "a bookstore?!",
+     "y": 760,
+     "at": 1,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "the splits:",
+     "y": 360,
+     "at": 2,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "1998: 2-for-1",
+     "y": 465,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "1999: 3-for-1",
+     "y": 565,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "1999: 2-for-1",
+     "y": 665,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "2022: 20-for-1",
+     "y": 765,
+     "at": 2,
+     "size": 58,
+     "id": "f2"
+    },
+    {
+     "type": "highlight",
+     "of": "f2",
+     "at": 2,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "until": 4,
+   "els": [
+    {
+     "type": "text",
+     "text": "1 IPO share became (shares):",
+     "y": 370,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 240,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 3,
+     "id": "n3"
+    },
+    {
+     "type": "underline",
+     "of": "n3",
+     "color": "blue",
+     "at": 3,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "2 x 3 x 2 x 20",
+     "y": 760,
+     "at": 3,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "els": [
+    {
+     "type": "text",
+     "text": "your shares now:",
+     "y": 370,
+     "at": 4,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 13333,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 4,
+     "id": "n4"
+    },
+    {
+     "type": "underline",
+     "of": "n4",
+     "color": "blue",
+     "at": 4,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "no extra money in",
+     "y": 760,
+     "at": 4,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "cheer",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "els": [
+    {
+     "type": "text",
+     "text": "close, Nov 27, 2026:",
+     "y": 370,
+     "at": 5,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 254.12,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 2,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 5,
+     "id": "n5"
+    },
+    {
+     "type": "underline",
+     "of": "n5",
+     "color": "blue",
+     "at": 5,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "per share",
+     "y": 760,
+     "at": 5,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "els": [
+    {
+     "type": "text",
+     "text": "$1,000 from 1997, now:",
+     "y": 370,
+     "at": 6,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 3.39,
+     "prefix": "$",
+     "suffix": "M",
+     "decimals": 2,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 6,
+     "id": "n6"
+    },
+    {
+     "type": "underline",
+     "of": "n6",
+     "color": "red",
+     "at": 6,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "wait, what?!",
+     "y": 760,
+     "at": 6,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "IPO $18 (May 15, 1997), x240 splits,",
+      "close $254.12 (Nov 27, 2026):",
+      "$1,000 = about $3.39M.",
+      "Hindsight, before taxes."
+     ],
+     "y": 350,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 7,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 7,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 7,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 7
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "$1,000 at Amazon's IPO?",
+  "big": "$3.39M",
+  "sub": "as of Nov 27, 2026",
+  "date": "$1,000 Then · Amazon IR",
+  "big_color": "red",
+  "big_size": 190
+ },
+ "sources": [
+  {
+   "claim": "Amazon Investor Relations FAQ (Wayback copy, May 21, 2023): 'Amazon went public on May 15, 1997, and the IPO price was $18.00, or $0.075 adjusted for the stocks splits'; splits: 2-for-1 effective June 2, 1998; 3-for-1 effective Jan 5, 1999; 2-for-1 effective Sep 1, 1999; 20-for-1 effective June 3, 2022. Fetched Nov 29, 2026 IST.",
+   "url": "https://webcf.waybackmachine.org/web/20230521191205/https://ir.aboutamazon.com/faqs/default.aspx"
+  },
+  {
+   "claim": "StockAnalysis AMZN history: Nov 27, 2026 close 254.12 ('At close: Nov 27, 2026, 1:00 PM EST'). Fetched Nov 29, 2026 IST.",
+   "url": "https://stockanalysis.com/stocks/amzn/history/"
+  },
+  {
+   "claim": "Motley Fool (Nov 4, 2025): one IPO share at $18 would be 240 shares today; quote box '$254.12' as of 1:00 PM ET 11/27/26. Fetched Nov 29, 2026 IST.",
+   "url": "https://www.fool.com/investing/2025/11/04/if-youd-bought-1-share-of-amazon-at-its-ipo-heres"
+  },
+  {
+   "claim": "Python: 2 x 3 x 2 x 20 = 240; 1,000 / 18 = 55.56 shares; x 240 = 13,333.33 shares; x $254.12 = $3,388,267 (about $3.39M); 254.12 / 0.075 = 3,388x. Hypothetical, no dividends assumed, before taxes.",
+   "url": "https://stockanalysis.com/stocks/amzn/history/"
+  }
+ ],
+ "post": {
+  "post_at": "2026-11-30T22:00:00+05:30",
+  "instagram_caption": "$1,000 in Amazon's 1997 IPO would be worth about $3.39 million today.\n\nAmazon went public on May 15, 1997 at $18 a share (Amazon IR), so $1,000 bought about 55.5 shares. Four stock splits (2-for-1 in 1998, 3-for-1 and 2-for-1 in 1999, 20-for-1 in 2022) turned each IPO share into 240, or about 13,333 shares. At the Nov 27, 2026 close of $254.12, that is about $3.39 million, roughly 3,388 times the money. Hypothetical and in hindsight, before taxes. Past results don't guarantee future ones.\n\nWhat would you have done with a $18 bookstore stock in 1997?\n\nSource: Amazon Investor Relations, StockAnalysis (Nov 27, 2026 close). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#amazon #stockmarket #investing #compounding #therealnumber",
+  "youtube_title": "$1,000 in Amazon's 1997 IPO Is Now About $3.39 Million",
+  "youtube_description": "Amazon went public on May 15, 1997 at $18 a share. Four stock splits (2-for-1 in 1998, 3-for-1 and 2-for-1 in 1999, 20-for-1 in 2022) turned each IPO share into 240 shares. $1,000 bought about 55.5 shares, now about 13,333 shares; at the Nov 27, 2026 close of $254.12 that is about $3.39 million, roughly 3,388 times. Hypothetical and in hindsight, before taxes; past results don't guarantee future returns. Education only, not financial advice. AI narration.\n\nSources: Amazon IR FAQ https://webcf.waybackmachine.org/web/20230521191205/https://ir.aboutamazon.com/faqs/default.aspx · StockAnalysis https://stockanalysis.com/stocks/amzn/history/\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#amazon #stockmarket #investing",
+  "youtube_tags": [
+   "Amazon stock",
+   "Amazon IPO",
+   "$1000 in Amazon",
+   "stock splits",
+   "the real number"
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "073_amazon_1997",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "$1,000 Then",
+ "speed": 1.08,
+ "keywords": [
+  "Amazon",
+  "IPO",
+  "split",
+  "bookstore",
+  "shares",
+  "times"
+ ],
+ "beats": [
+  {
+   "say": "May fifteenth, nineteen ninety-seven. An online bookstore sells its shares to the public at eighteen dollars each.",
+   "cap": "May 15, 1997. An online bookstore sells its shares to the public at $18 each.",
+   "pause": 0.35,
+   "show": {
+    "kind": "hook",
+    "big": "$18",
+    "sub": "Amazon's IPO price",
+    "date": "May 15, 1997 · Amazon IR",
+    "color": "red",
+    "pose": "point"
+   }
+  },
+  {
+   "say": "Put in one thousand dollars, and you get about fifty-five and a half shares. Of a bookstore. Bold.",
+   "cap": "Put in $1,000, and you get about 55.5 shares. Of a bookstore. Bold.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "$1,000 at $18 buys (shares):",
+    "value": 55.56,
+    "decimals": 2,
+    "note": "a bookstore?!",
+    "color": "blue",
+    "pose": "think"
+   }
+  },
+  {
+   "say": "Then Amazon split its stock. Two for one, three for one, two for one again, and in twenty twenty-two, twenty for one.",
+   "cap": "Then Amazon split its stock. 2-for-1, 3-for-1, 2-for-1 again, and in 2022, 20-for-1.",
+   "pause": 0.3,
+   "show": {
+    "kind": "facts",
+    "label": "the splits:",
+    "lines": [
+     "1998: 2-for-1",
+     "1999: 3-for-1",
+     "1999: 2-for-1",
+     "2022: 20-for-1"
+    ],
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "So every IPO share became two hundred forty. Wait for the total.",
+   "cap": "So every IPO share became 240. Wait for the total.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "1 IPO share became (shares):",
+    "value": 240,
+    "note": "2 x 3 x 2 x 20",
+    "color": "blue",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "So your fifty-five and a half shares are now about thirteen thousand three hundred thirty-three.",
+   "cap": "So your 55.5 shares are now about 13,333.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "your shares now:",
+    "value": 13333,
+    "note": "no extra money in",
+    "color": "blue",
+    "pose": "cheer"
+   }
+  },
+  {
+   "say": "On November twenty-seventh, Amazon closed at two hundred fifty-four dollars and twelve cents.",
+   "cap": "On November 27, Amazon closed at $254.12.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "close, Nov 27, 2026:",
+    "value": 254.12,
+    "decimals": 2,
+    "prefix": "$",
+    "note": "per share",
+    "color": "blue",
+    "pose": "point"
+   }
+  },
+  {
+   "say": "So that thousand dollars would be worth about three point three nine million. Past results don't guarantee future ones.",
+   "cap": "So that $1,000 would be worth about $3.39 million. Past results don't guarantee future ones.",
+   "pause": 0.35,
+   "show": {
+    "kind": "number",
+    "label": "$1,000 from 1997, now:",
+    "value": 3.39,
+    "decimals": 2,
+    "prefix": "$",
+    "suffix": "M",
+    "note": "wait, what?!",
+    "color": "red",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "The real number isn't one thousand dollars. It's three thousand three hundred eighty-eight times. Follow for more.",
+   "cap": "The real number isn't $1,000. It's about 3,388 times. Follow for more.",
+   "pause": 0.45,
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "IPO $18 (May 15, 1997), x240 splits,",
+     "close $254.12 (Nov 27, 2026):",
+     "$1,000 = about $3.39M.",
+     "Hindsight, before taxes."
+    ],
+    "pose": "point"
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "$1,000 at Amazon's IPO?",
+  "big": "$3.39M",
+  "sub": "as of Nov 27, 2026",
+  "date": "$1,000 Then · Amazon IR",
+  "big_color": "red",
+  "big_size": 190
+ },
+ "sources": [
+  {
+   "claim": "Amazon Investor Relations FAQ (Wayback copy, May 21, 2023): 'Amazon went public on May 15, 1997, and the IPO price was $18.00, or $0.075 adjusted for the stocks splits'; splits: 2-for-1 effective June 2, 1998; 3-for-1 effective Jan 5, 1999; 2-for-1 effective Sep 1, 1999; 20-for-1 effective June 3, 2022. Fetched Nov 29, 2026 IST.",
+   "url": "https://webcf.waybackmachine.org/web/20230521191205/https://ir.aboutamazon.com/faqs/default.aspx"
+  },
+  {
+   "claim": "StockAnalysis AMZN history: Nov 27, 2026 close 254.12 ('At close: Nov 27, 2026, 1:00 PM EST'). Fetched Nov 29, 2026 IST.",
+   "url": "https://stockanalysis.com/stocks/amzn/history/"
+  },
+  {
+   "claim": "Motley Fool (Nov 4, 2025): one IPO share at $18 would be 240 shares today; quote box '$254.12' as of 1:00 PM ET 11/27/26. Fetched Nov 29, 2026 IST.",
+   "url": "https://www.fool.com/investing/2025/11/04/if-youd-bought-1-share-of-amazon-at-its-ipo-heres"
+  },
+  {
+   "claim": "Python: 2 x 3 x 2 x 20 = 240; 1,000 / 18 = 55.56 shares; x 240 = 13,333.33 shares; x $254.12 = $3,388,267 (about $3.39M); 254.12 / 0.075 = 3,388x. Hypothetical, no dividends assumed, before taxes.",
+   "url": "https://stockanalysis.com/stocks/amzn/history/"
+  }
+ ],
+ "post": {
+  "post_at": "2026-11-30T22:00:00+05:30",
+  "instagram_caption": "$1,000 in Amazon's 1997 IPO would be worth about $3.39 million today.\n\nAmazon went public on May 15, 1997 at $18 a share (Amazon IR), so $1,000 bought about 55.5 shares. Four stock splits (2-for-1 in 1998, 3-for-1 and 2-for-1 in 1999, 20-for-1 in 2022) turned each IPO share into 240, or about 13,333 shares. At the Nov 27, 2026 close of $254.12, that is about $3.39 million, roughly 3,388 times the money. Hypothetical and in hindsight, before taxes. Past results don't guarantee future ones.\n\nWhat would you have done with a $18 bookstore stock in 1997?\n\nSource: Amazon Investor Relations, StockAnalysis (Nov 27, 2026 close). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#amazon #stockmarket #investing #compounding #therealnumber",
+  "youtube_title": "$1,000 in Amazon's 1997 IPO Is Now About $3.39 Million",
+  "youtube_description": "Amazon went public on May 15, 1997 at $18 a share. Four stock splits (2-for-1 in 1998, 3-for-1 and 2-for-1 in 1999, 20-for-1 in 2022) turned each IPO share into 240 shares. $1,000 bought about 55.5 shares, now about 13,333 shares; at the Nov 27, 2026 close of $254.12 that is about $3.39 million, roughly 3,388 times. Hypothetical and in hindsight, before taxes; past results don't guarantee future returns. Education only, not financial advice. AI narration.\n\nSources: Amazon IR FAQ https://webcf.waybackmachine.org/web/20230521191205/https://ir.aboutamazon.com/faqs/default.aspx · StockAnalysis https://stockanalysis.com/stocks/amzn/history/\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#amazon #stockmarket #investing",
+  "youtube_tags": [
+   "Amazon stock",
+   "Amazon IPO",
+   "$1000 in Amazon",
+   "stock splits",
+   "the real number"
+  ]
+ }
+}
