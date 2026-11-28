@@ -1,0 +1,339 @@
+{
+ "id": "070_crypto_heist_2025",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Crypto Clearly",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "caption_keywords": [
+  "stolen",
+  "hack",
+  "Bybit",
+  "North Korea",
+  "Chainalysis",
+  "one"
+ ],
+ "phrases": [
+  {
+   "say": "How much crypto did thieves steal in twenty twenty-five? More than three point four billion dollars.",
+   "cap": "How much crypto did thieves steal in 2025? More than $3.4 billion.",
+   "pause": 0.35
+  },
+  {
+   "say": "That's from Chainalysis, a firm that tracks crypto crime. Now guess how much came from ONE hack.",
+   "cap": "That's from Chainalysis, a firm that tracks crypto crime. Now guess how much came from ONE hack.",
+   "pause": 0.3
+  },
+  {
+   "say": "First, hackers linked to North Korea took at least two point oh two billion. A record.",
+   "cap": "First, hackers linked to North Korea took at least $2.02 billion. A record.",
+   "pause": 0.3
+  },
+  {
+   "say": "And one exchange, Bybit, lost about one and a half billion dollars. In a single attack.",
+   "cap": "And one exchange, Bybit, lost about $1.5 billion. In a single attack.",
+   "pause": 0.35
+  },
+  {
+   "say": "The real number isn't three point four billion. It's nearly half of it, from one hack. Follow for more.",
+   "cap": "The real number isn't $3.4 billion. It's nearly half of it, from one hack. Follow for more.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "$3.4B",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "stolen from crypto in 2025",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "Chainalysis · Dec 18, 2025",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "the count:",
+     "y": 360,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "Chainalysis, Dec 18, 2025",
+     "y": 465,
+     "at": 1,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "January to early December",
+     "y": 565,
+     "at": 1,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "one hack: ?",
+     "y": 665,
+     "at": 1,
+     "size": 58,
+     "id": "f1"
+    },
+    {
+     "type": "highlight",
+     "of": "f1",
+     "at": 1,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "North Korea-linked hackers:",
+     "y": 370,
+     "at": 2,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 2.02,
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 2,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 2,
+     "id": "n2"
+    },
+    {
+     "type": "underline",
+     "of": "n2",
+     "color": "blue",
+     "at": 2,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "a record, wait what?",
+     "y": 760,
+     "at": 2,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "until": 4,
+   "els": [
+    {
+     "type": "text",
+     "text": "Bybit, one attack:",
+     "y": 370,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 1.5,
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 3,
+     "id": "n3"
+    },
+    {
+     "type": "underline",
+     "of": "n3",
+     "color": "red",
+     "at": 3,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "ouch",
+     "y": 760,
+     "at": 3,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "Chainalysis, Dec 2025:",
+      "$3.4B+ stolen in 2025,",
+      "Bybit about $1.5B (~44%).",
+      "Crypto is high risk."
+     ],
+     "y": 350,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 4,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 4,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 4,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 4
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "$3.4B stolen. One hack took?",
+  "big": "~44%",
+  "sub": "nearly half, in one attack",
+  "date": "Crypto Clearly · Chainalysis",
+  "big_color": "red",
+  "big_size": 190
+ },
+ "sources": [
+  {
+   "claim": "The Block, Dec 18, 2025, citing Chainalysis: 'Cryptocurrency theft totaled over $3.41 billion from January through early December'; the Bybit hack 'accounted for around 44% of the annual total'; North Korea 'achieving a record amount of crypto thefts worth at least $2.02 billion in 2025'. Fetched Nov 29, 2026 IST.",
+   "url": "https://www.theblock.co/post/382477/crypto-hack-2025-chainalysis"
+  },
+  {
+   "claim": "PYMNTS, Dec 18, 2025: more than $3.4 billion stolen; 'Nearly half of that total' came from a single incident, the Bybit compromise at $1.5 billion; North Korea stole $2.02 billion. Fetched Nov 29, 2026 IST.",
+   "url": "https://www.pymnts.com/cryptocurrency/2025/crypto-thefts-reached-3-4-billion-in-2025/"
+  },
+  {
+   "claim": "CryptoPotato, Dec 18, 2025: 'more than $3.4 billion stolen between January and early December'; Bybit 'accounted for approximately $1.5 billion of that total'; DPRK-linked hackers stole 'at least $2.02 billion'. Fetched Nov 29, 2026 IST.",
+   "url": "https://cryptopotato.com/north-korea-stole-over-2b-in-crypto-in-2025-despite-fewer-confirmed-attacks-chainalysis/"
+  },
+  {
+   "claim": "Fortune, Dec 18, 2025: Chainalysis counted 'more than $3.4 billion in stolen crypto' in 2025. Fetched Nov 29, 2026 IST.",
+   "url": "https://www.fortune.com/2025/12/18/north-korea-stole-a-record-amount-of-crypto"
+  },
+  {
+   "claim": "Python: 1.5 / 3.41 = 44.0% (nearly half), matches The Block's 'around 44%'.",
+   "url": "https://www.theblock.co/post/382477/crypto-hack-2025-chainalysis"
+  }
+ ],
+ "post": {
+  "post_at": "2026-11-29T08:00:00+05:30",
+  "instagram_caption": "More than $3.4 billion of crypto was stolen in 2025. Nearly half came from one hack.\n\nChainalysis counted over $3.4 billion stolen from January to early December 2025 (reported Dec 18, 2025). Hackers linked to North Korea took at least $2.02 billion, a record. One exchange, Bybit, lost about $1.5 billion in a single attack, around 44% of the year's total. Crypto products are unregulated and can be highly risky.\n\nDid you know one attack could be that big?\n\nSource: Chainalysis via The Block and PYMNTS (Dec 18, 2025). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#crypto #bitcoin #cybersecurity #moneyfacts #therealnumber",
+  "youtube_title": "$3.4B of Crypto Stolen in 2025. One Hack Took Nearly Half",
+  "youtube_description": "Chainalysis counted more than $3.4 billion of crypto stolen from January to early December 2025 (reported Dec 18, 2025). Hackers linked to North Korea took at least $2.02 billion, a record, and the Bybit exchange lost about $1.5 billion in a single attack, around 44% of the total. Crypto products are unregulated and can be highly risky. Education only, not financial advice. AI narration.\n\nSources: The Block https://www.theblock.co/post/382477/crypto-hack-2025-chainalysis · PYMNTS https://www.pymnts.com/cryptocurrency/2025/crypto-thefts-reached-3-4-billion-in-2025/ · Fortune https://www.fortune.com/2025/12/18/north-korea-stole-a-record-amount-of-crypto\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#crypto #bitcoin #cybersecurity",
+  "youtube_tags": [
+   "crypto hack",
+   "Bybit hack",
+   "crypto theft 2025",
+   "Chainalysis",
+   "the real number"
+  ]
+ }
+}
