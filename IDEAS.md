@@ -42,3 +42,4 @@ India Edition: at most 1 in 7 posts.
 | Myth vs Math | 10% a year doubles in 7.3 years, not 10 | ln2/ln1.1 = 7.27 | queued 072_double_myth (2026-11-30 08:00 IST) |
 | The Real Cost | $100 of Oct 2000 stuff costs about $194 | CPI-U 174.0 to 337.511 (BLS, Oct 2026) | queued 074_hundred_since_2000 (2026-12-03 08:00 IST) |
 | Crypto Clearly | All of crypto is about 56% of Nvidia | ~$2.1T crypto (Dec 2) vs $3.78T Nvidia (Dec 1 close) | queued 076_crypto_vs_nvidia (2026-12-04 08:00 IST) |
+| How They Really Make Money | Visa keeps about 51 cents of every $1, lends nothing | $23.5B / $45.9B (Visa FY2026, Oct 27, 2026) | queued 077_visa_51_cents (2026-12-04 22:00 IST) |

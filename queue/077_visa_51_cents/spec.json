@@ -1,0 +1,407 @@
+{
+ "id": "077_visa_51_cents",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "How They Really Make Money",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "caption_keywords": [
+  "Visa",
+  "network",
+  "bank",
+  "fees",
+  "profit",
+  "transactions",
+  "lend"
+ ],
+ "phrases": [
+  {
+   "say": "Every time you tap a Visa card, Visa makes money. And it never lends you a single cent.",
+   "cap": "Every time you tap a Visa card, Visa makes money. And it never lends you a single cent.",
+   "pause": 0.35
+  },
+  {
+   "say": "Visa doesn't issue your card.",
+   "cap": "Visa doesn't issue your card.",
+   "pause": 0.25
+  },
+  {
+   "say": "It doesn't lend you the money.",
+   "cap": "It doesn't lend you the money.",
+   "pause": 0.25
+  },
+  {
+   "say": "It doesn't even set your interest rate. Your bank does all that.",
+   "cap": "It doesn't even set your interest rate. Your bank does all that.",
+   "pause": 0.3
+  },
+  {
+   "say": "Visa runs the network in the middle, and earns fees on the payments flowing through it.",
+   "cap": "Visa runs the network in the middle, and earns fees on the payments flowing through it.",
+   "pause": 0.3
+  },
+  {
+   "say": "In just July to September, it processed seventy-four point two billion transactions. About nine thousand three hundred a second.",
+   "cap": "In just July to September, it processed 74.2 billion transactions. About 9,300 a second.",
+   "pause": 0.3
+  },
+  {
+   "say": "In the year to September, Visa's net revenue was forty-five point nine billion dollars.",
+   "cap": "In the year to September, Visa's net revenue was $45.9 billion.",
+   "pause": 0.3
+  },
+  {
+   "say": "And the profit? Twenty-three point five billion. That's about fifty-one cents of every dollar it takes in. Wait, what?",
+   "cap": "And the profit? $23.5 billion. That's about 51 cents of every dollar it takes in. Wait, what?",
+   "pause": 0.35
+  },
+  {
+   "say": "The real number isn't the tap. It's fifty-one cents of every dollar. Follow for more.",
+   "cap": "The real number isn't the tap. It's 51 cents of every dollar. Follow for more.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "$0 lent",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "still makes billions",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "How They Really Make Money · Visa",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 4,
+   "els": [
+    {
+     "type": "text",
+     "text": "Visa does NOT:",
+     "y": 360,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "issue your card",
+     "y": 465,
+     "at": 1,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "lend you money",
+     "y": 565,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "set your interest rate",
+     "y": 665,
+     "at": 3,
+     "size": 58,
+     "id": "f1"
+    },
+    {
+     "type": "highlight",
+     "of": "f1",
+     "at": 3,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "shrug",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "els": [
+    {
+     "type": "text",
+     "text": "transactions, Jul to Sep 2026:",
+     "y": 370,
+     "at": 4,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 74.2,
+     "prefix": "",
+     "suffix": "B",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 4,
+     "id": "n4"
+    },
+    {
+     "type": "underline",
+     "of": "n4",
+     "color": "blue",
+     "at": 4,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "about 9,300 a second",
+     "y": 760,
+     "at": 5,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "els": [
+    {
+     "type": "text",
+     "text": "net revenue, fiscal 2026:",
+     "y": 370,
+     "at": 6,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 45.9,
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 6,
+     "id": "n6"
+    },
+    {
+     "type": "underline",
+     "of": "n6",
+     "color": "blue",
+     "at": 6,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "up 15% in a year",
+     "y": 760,
+     "at": 6,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "els": [
+    {
+     "type": "text",
+     "text": "profit per $1 of revenue:",
+     "y": 370,
+     "at": 7,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 0.51,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 2,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 7,
+     "id": "n7"
+    },
+    {
+     "type": "underline",
+     "of": "n7",
+     "color": "red",
+     "at": 7,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "$23.5B net income",
+     "y": 760,
+     "at": 7,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "Visa fiscal 2026 (to Sep 30):",
+      "net revenue $45.9B,",
+      "GAAP net income $23.5B.",
+      "Source: Visa, Oct 27, 2026."
+     ],
+     "y": 350,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 8,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 8,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 8,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 8
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "Visa's profit on every $1:",
+  "big": "51¢",
+  "sub": "and it lends you nothing",
+  "date": "How They Really Make Money",
+  "big_color": "red",
+  "big_size": 200
+ },
+ "sources": [
+  {
+   "claim": "Visa fiscal Q4 and full-year 2026 results (San Francisco, Oct 27, 2026; Form 8-K exhibit): full year 'Net revenue of $45.9B, an increase of 15%'; 'GAAP net income of $23.5B or $12.32 per share'; fiscal Q4 processed transactions 'were 74.2 billion, a 10% increase over the prior year'. Fetched Dec 3, 2026 IST.",
+   "url": "https://last10k.com/sec-filings/v/0001403161-26-000126.htm"
+  },
+  {
+   "claim": "Business Wire via Finviz (Oct 27, 2026, 4:05 PM): Visa Fiscal Fourth Quarter and Full-Year 2026 Financial Results release. Fetched Dec 3, 2026 IST.",
+   "url": "https://finviz.com/news/409299/visa-fiscal-fourth-quarter-and-full-year-2026-financial-results"
+  },
+  {
+   "claim": "Visa fiscal 2025 Form 10-K: 'We do not issue cards, extend credit or set rates and fees for account holders of Visa products'; net revenue 'is primarily generated from payments volume on Visa products'. Fetched Dec 3, 2026 IST.",
+   "url": "https://uk.marketscreener.com/news/visa-annual-report-for-fiscal-year-ending-september-30-2025-form-10-k-ce7d5cd3dd8dfe26"
+  },
+  {
+   "claim": "Python, Dec 3, 2026 IST: 23.5 / 45.9 = 0.512 (about 51 cents of profit per $1 of net revenue, GAAP); 74.2 billion / 92 days (Jul 1 to Sep 30) = 806.5 million a day = about 9,335 a second (about 9,300).",
+   "url": "https://last10k.com/sec-filings/v/0001403161-26-000126.htm"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-04T22:00:00+05:30",
+  "instagram_caption": "Visa keeps about 51 cents of profit from every dollar it takes in. And it never lends you a cent.\n\nVisa doesn't issue cards, extend credit or set your interest rate; banks do that (Visa 10-K). It runs the network in the middle and earns fees on the payments flowing through it. In fiscal 2026 (year to Sep 30), Visa reported net revenue of $45.9 billion, up 15%, and GAAP net income of $23.5 billion: about 51 cents per dollar of revenue. In July to September alone it processed 74.2 billion transactions, about 9,300 a second.\n\nHow many times did you tap your card this week?\n\nSource: Visa fiscal 2026 results (Oct 27, 2026), Visa 10-K. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#visa #howtheymakemoney #business #fintech #therealnumber",
+  "youtube_title": "Visa Keeps 51 Cents of Every Dollar. It Never Lends You a Cent",
+  "youtube_description": "Visa doesn't issue cards, extend credit or set rates for cardholders; banks do (Visa 10-K). It runs the payment network and earns fees on the payments that flow through it. For fiscal 2026 (year to Sep 30, 2026), Visa reported net revenue of $45.9 billion (up 15%) and GAAP net income of $23.5 billion, about 51 cents per dollar of revenue. In fiscal Q4 (Jul to Sep) it processed 74.2 billion transactions, about 9,300 a second. Results released Oct 27, 2026. Education only, not financial advice. AI narration.\n\nSources: Visa fiscal 2026 results https://last10k.com/sec-filings/v/0001403161-26-000126.htm · Business Wire via Finviz https://finviz.com/news/409299/visa-fiscal-fourth-quarter-and-full-year-2026-financial-results · Visa 10-K https://uk.marketscreener.com/news/visa-annual-report-for-fiscal-year-ending-september-30-2025-form-10-k-ce7d5cd3dd8dfe26\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#visa #business #fintech",
+  "youtube_tags": [
+   "Visa",
+   "how Visa makes money",
+   "payment network",
+   "profit margin",
+   "the real number"
+  ]
+ }
+}
