@@ -12,7 +12,6 @@ payment, Binance hack, Oct 2026 Nasdaq wipeout.
 | $1,000 Then | $1,000 with Buffett in 1965 | 5,502,284% vs 39,054% S&P | Berkshire annual letter (latest) |
 | The Real Cost | Same debt, paid off 15 years faster | $200/month: 33 months, ~$1,486 interest | compute (state APR + rule) |
 | Crypto, Clearly | Crypto thieves stole $2.7B in one year | 2025 total | Chainalysis / TRM report |
-| Crypto, Clearly | The whole crypto market vs one company | total crypto cap vs Nvidia cap | CoinGecko + close, today |
 | Myth vs Math | Tulip mania prices | myth vs record | academic source |
 | The Real Cost (India Edition) | Your "safe" FD is losing money | ~ -0.25% real after 30% tax | RBI CPI + bank FD rate, today |
 | The Real Cost (India Edition) | A ₹50 lakh home loan costs ₹1.04 crore | 8.5%, 20 years | compute |
@@ -42,3 +41,4 @@ India Edition: at most 1 in 7 posts.
 | Crypto Clearly | $3.4B of crypto stolen in 2025, Bybit ~44% | Chainalysis via The Block (Dec 18, 2025) | queued 070_crypto_heist_2025 (2026-11-29 08:00 IST) |
 | Myth vs Math | 10% a year doubles in 7.3 years, not 10 | ln2/ln1.1 = 7.27 | queued 072_double_myth (2026-11-30 08:00 IST) |
 | The Real Cost | $100 of Oct 2000 stuff costs about $194 | CPI-U 174.0 to 337.511 (BLS, Oct 2026) | queued 074_hundred_since_2000 (2026-12-03 08:00 IST) |
+| Crypto Clearly | All of crypto is about 56% of Nvidia | ~$2.1T crypto (Dec 2) vs $3.78T Nvidia (Dec 1 close) | queued 076_crypto_vs_nvidia (2026-12-04 08:00 IST) |
