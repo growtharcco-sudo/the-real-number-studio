@@ -1,0 +1,387 @@
+{
+ "id": "074_hundred_since_2000",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "The Real Cost",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "caption_keywords": [
+  "prices",
+  "inflation",
+  "basket",
+  "2000",
+  "October",
+  "ouch"
+ ],
+ "phrases": [
+  {
+   "say": "A hundred dollars in the year two thousand. What does it take to buy the same stuff today?",
+   "cap": "$100 in the year 2000. What does it take to buy the same stuff today?",
+   "pause": 0.35
+  },
+  {
+   "say": "America's consumer price index was one hundred seventy-four in October two thousand.",
+   "cap": "America's consumer price index was 174.0 in October 2000.",
+   "pause": 0.3
+  },
+  {
+   "say": "This October? Three hundred thirty-seven point five.",
+   "cap": "This October? 337.5.",
+   "pause": 0.3
+  },
+  {
+   "say": "So a hundred dollars today buys about what fifty-one dollars and fifty-five cents bought back then. Ouch.",
+   "cap": "So $100 today buys about what $51.55 bought back then. Ouch.",
+   "pause": 0.3
+  },
+  {
+   "say": "Prices rose about ninety-four percent. The same basket now costs about one hundred ninety-four dollars.",
+   "cap": "Prices rose about 94%. The same basket now costs about $194.",
+   "pause": 0.35
+  },
+  {
+   "say": "The real number isn't a hundred dollars. It's one hundred ninety-four. Follow for more.",
+   "cap": "The real number isn't $100. It's $194. Follow for more.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "$100?",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "from October 2000",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "The Real Cost · US CPI",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "US prices, Oct 2000:",
+     "y": 370,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 174.0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 1,
+     "id": "n1"
+    },
+    {
+     "type": "underline",
+     "of": "n1",
+     "color": "blue",
+     "at": 1,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "index, 1982-84 = 100",
+     "y": 760,
+     "at": 1,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "US prices, Oct 2026:",
+     "y": 370,
+     "at": 2,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 337.5,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 2,
+     "id": "n2"
+    },
+    {
+     "type": "underline",
+     "of": "n2",
+     "color": "blue",
+     "at": 2,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "wait, what?",
+     "y": 760,
+     "at": 2,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "until": 4,
+   "els": [
+    {
+     "type": "text",
+     "text": "$100 now = in 2000 money:",
+     "y": 370,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 51.55,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 2,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 3,
+     "id": "n3"
+    },
+    {
+     "type": "underline",
+     "of": "n3",
+     "color": "blue",
+     "at": 3,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "ouch.",
+     "y": 760,
+     "at": 3,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shrug",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "els": [
+    {
+     "type": "text",
+     "text": "Oct 2000's $100 basket now:",
+     "y": 370,
+     "at": 4,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 194,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 4,
+     "id": "n4"
+    },
+    {
+     "type": "underline",
+     "of": "n4",
+     "color": "red",
+     "at": 4,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "+94% in 26 years",
+     "y": 760,
+     "at": 4,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "US CPI-U, not seas. adj.:",
+      "Oct 2000 174.0, Oct 2026 337.511.",
+      "$100 then = about $194 now.",
+      "Source: BLS. Average prices."
+     ],
+     "y": 350,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 5,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 5,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 5,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 5
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "$100 of 2000 stuff costs now?",
+  "big": "$194",
+  "sub": "prices up about 94%",
+  "date": "The Real Cost · BLS CPI",
+  "big_color": "red",
+  "big_size": 190
+ },
+ "sources": [
+  {
+   "claim": "BLS CPI news release for October 2026 (released Nov 10, 2026): 'The Consumer Price Index for All Urban Consumers (CPI-U) increased to an index level of 337.511 (1982-84=100).' Table 1 all items, not seasonally adjusted, Oct 2026: 337.511. Fetched Dec 3, 2026 IST.",
+   "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+  },
+  {
+   "claim": "BLS historical CPI-U table, U.S. city average, all items (1982-84=100): row 2000 '168.8 169.8 171.2 171.3 171.5 172.4 172.8 172.8 173.7 174.0 174.1 174.0 172.2', so October 2000 = 174.0. Fetched Dec 3, 2026 IST.",
+   "url": "https://www.bls.gov/regions/midwest/data/consumerpriceindexhistorical_us_table.pdf"
+  },
+  {
+   "claim": "Python, Dec 3, 2026 IST: 337.511 / 174.0 = 1.9397, so $100 of Oct 2000 prices = $193.97 (about $194), a 93.97% rise (about 94%); $100 x 174.0 / 337.511 = $51.55. Average US consumer prices; individual items differ.",
+   "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-03T08:00:00+05:30",
+  "instagram_caption": "$100 of stuff from October 2000 costs about $194 today.\n\nThe US consumer price index (CPI-U, not seasonally adjusted) was 174.0 in October 2000 and 337.511 in October 2026, the latest month published by the Bureau of Labor Statistics. That means average prices rose about 94%. Put the other way, $100 today buys about what $51.55 bought in 2000. These are average US consumer prices; some things rose much more, some much less.\n\nWhat costs way more now than you remember?\n\nSource: US Bureau of Labor Statistics, CPI (Oct 2026 release, Nov 10, 2026). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#inflation #personalfinance #economy #moneytips #therealnumber",
+  "youtube_title": "$100 From the Year 2000 Now Costs About $194",
+  "youtube_description": "The US consumer price index (CPI-U, not seasonally adjusted, 1982-84=100) was 174.0 in October 2000 and 337.511 in October 2026 (BLS release of Nov 10, 2026). So average prices rose about 94%: a $100 basket from October 2000 costs about $194 now, and $100 today buys about what $51.55 did then. Average US prices; individual items differ. Education only, not financial advice. AI narration.\n\nSources: BLS CPI October 2026 https://www.bls.gov/news.release/archives/cpi_11102026.htm · BLS historical CPI-U table https://www.bls.gov/regions/midwest/data/consumerpriceindexhistorical_us_table.pdf\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#inflation #personalfinance #economy",
+  "youtube_tags": [
+   "inflation",
+   "CPI",
+   "cost of living",
+   "purchasing power",
+   "the real number"
+  ]
+ }
+}

@@ -41,3 +41,4 @@ India Edition: at most 1 in 7 posts.
 | $1,000 Then | $1,000 in Amazon's 1997 IPO: about $3.39M | $18 IPO, x240 splits, $254.12 close (Nov 27, 2026) | queued 073_amazon_1997 (2026-11-30 22:00 IST) |
 | Crypto Clearly | $3.4B of crypto stolen in 2025, Bybit ~44% | Chainalysis via The Block (Dec 18, 2025) | queued 070_crypto_heist_2025 (2026-11-29 08:00 IST) |
 | Myth vs Math | 10% a year doubles in 7.3 years, not 10 | ln2/ln1.1 = 7.27 | queued 072_double_myth (2026-11-30 08:00 IST) |
+| The Real Cost | $100 of Oct 2000 stuff costs about $194 | CPI-U 174.0 to 337.511 (BLS, Oct 2026) | queued 074_hundred_since_2000 (2026-12-03 08:00 IST) |
