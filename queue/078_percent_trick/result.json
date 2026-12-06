@@ -3,5 +3,5 @@
  "yt_url": "https://youtube.com/shorts/3A_akaZIbcM",
  "yt_privacy": "public",
  "yt_thumb": "set",
- "last_error": "2026-12-06T18:34:09.613638+00:00 Instagram API error 400: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"The Instagram account is restricted.\",\"error_user_title\":\"User is restricted\",\"fbtrace_id\":\"AZeEbKnFbhNE7tSmpb0StGr\"}}"
+ "last_error": "2026-12-06T18:34:37.168694+00:00 Instagram API error 400: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"The Instagram account is restricted.\",\"error_user_title\":\"User is restricted\",\"fbtrace_id\":\"AJJXevmlhT9tMKpWJkoJisF\"}}"
 }
