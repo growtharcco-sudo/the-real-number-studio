@@ -1,3 +1,4 @@
+import math
 """The Real Number notebook style, as a reusable engine.
 
 A reel is described by a spec (see specs/*.json). Times are given in phrases, not seconds:
@@ -258,6 +259,105 @@ class Stick(El):
             fr.alpha_composite(fade(s.bimg, a), (max(10, bx), by))
 
 
+
+_pct = {}
+def pct_rings(f):
+    """Boxes of the two little circles (rings) of the % glyph, found from the glyph's own pixels:
+    each ring = its hole plus the stroke around it. Returned top-left first."""
+    if f.size in _pct: return _pct[f.size]
+    import numpy as np
+    from scipy import ndimage
+    bb = f.getbbox("%"); w, h = bb[2] + 4, bb[3] + 4
+    im = Image.new("L", (w, h), 0); ImageDraw.Draw(im).text((0, 0), "%", font=f, fill=255)
+    ink = np.array(im) > 128
+    lab, n = ndimage.label(~ink)
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
+    holes = []
+    for k in range(1, n + 1):
+        if k in border: continue
+        ys, xs = np.where(lab == k)
+        if len(ys) < 20: continue
+        holes.append((xs.min(), ys.min(), xs.max(), ys.max()))
+    holes.sort(key=lambda b: b[1])
+    out = []
+    for x0, y0, x1, y1 in holes[:2]:                       # grow each hole by the ring's stroke width
+        sw = max(4, (x1 - x0) * 0.9)
+        out.append((x0 - sw, y0 - sw, x1 + sw, y1 + sw))
+    _pct[f.size] = out
+    return out
+
+class Eq(El):
+    """Equation that writes on, then gets red hand-drawn slashes over chosen characters.
+    marks: list of (char index or "pct_top"/"pct_bot", start time). The % sign's two circles are the two zeros."""
+    def __init__(s, txt, f, color, y, t0, t1, marks):
+        super().__init__(t0, t1, 0.35); s.txt, s.f, s.col, s.y = txt, f, color, y
+        s.img = timg(txt, f, color); s.x = CX - s.img.width // 2; s.marks = marks
+        L, Tp, _, _ = f.getbbox(txt); ox, oy = s.x + 14 - L, s.y + 14 - Tp
+        s.ox, s.oy = ox, oy
+        s.boxes = []
+        for i, ch in enumerate(txt):
+            x0 = ox + f.getlength(txt[:i]); bb = f.getbbox(ch)
+            s.boxes.append((x0 + bb[0], oy + bb[1], x0 + bb[2], oy + bb[3]))
+    def target(s, m):
+        if isinstance(m, int): return s.boxes[m], 0.0
+        i = s.txt.index("%"); holes = pct_rings(s.f)
+        ox = s.ox + s.f.getlength(s.txt[:i]); oy = s.oy
+        hx0, hy0, hx1, hy1 = holes[0 if m == "pct_top" else 1]
+        return (ox + hx0, oy + hy0, ox + hx1, oy + hy1), 1.0
+    def draw(s, fr, d, t):
+        p, a = s.p(t), s.a(t)
+        if p <= 0 or a <= 0: return
+        fr.alpha_composite(fade(s.img, a * ease(p)), (int(s.x), int(s.y + 14 * (1 - ease(p)))))
+        red = COL["red"] + (int(255 * a),)
+        for m, tm in s.marks:
+            if t < tm: continue
+            q = ease(min(1, (t - tm) / 0.25)); (x0, y0, x1, y1), pc = s.target(m)
+            pad = 2 if pc else 4
+            if pc:                                   # circle round the little 0, then slash it
+                d.ellipse([x0 - pad, y0 - pad, x1 + pad, y1 + pad], outline=red, width=7)
+            sx, sy, ex, ey = x0 - pad, y1 + pad, x1 + pad, y0 - pad
+            d.line([(sx, sy), (sx + (ex - sx) * q, sy + (ey - sy) * q)], fill=red, width=11)
+
+
+class Hop(El):
+    """A number whose decimal point hops left, one place per hop, with little arc arrows. Ends as e.g. 6.3 or 4.86."""
+    def __init__(s, digits, hops, f, color, y, t0, t1, prefix="", hop_t=None):
+        super().__init__(t0, t1, 0.3); s.dg, s.n, s.f, s.col, s.y, s.pre = digits, hops, f, color, y, prefix
+        s.hop_t = hop_t if hop_t is not None else t0 + 0.6
+        s.dw = f.getlength(".") * 1.1
+        s.pw = f.getlength(prefix)
+        s.w = s.pw + sum(f.getlength(c) for c in digits) + s.dw
+        s.x0 = CX - s.w / 2
+    def draw(s, fr, d, t):
+        p, a = s.p(t), s.a(t)
+        if p <= 0 or a <= 0: return
+        A = int(255 * a * ease(p)); col = s.col + (A,); red = COL["red"] + (A,)
+        k = 0.0 if t < s.hop_t else min(s.n, (t - s.hop_t) / 0.55)     # hops done so far (fractional)
+        done = int(k); frac = k - done
+        L = len(s.dg); slot = L - min(s.n, done)                       # dot sits before digit index `slot`
+        # x positions: digits laid out with a dot-sized gap at the dot's CURRENT slot (gap glides during a hop)
+        xs = []; x = s.x0
+        d.text((x, s.y), s.pre, font=s.f, fill=col); x += s.pw
+        for i, c in enumerate(s.dg):
+            gap_here = (i == slot) * (1 - frac) + (i == slot - 1 and done < s.n) * frac
+            x += s.dw * gap_here
+            xs.append(x); d.text((x, s.y), c, font=s.f, fill=col); x += s.f.getlength(c)
+        endx = x + s.dw * (1 if slot == L and frac == 0 else 0)
+        # where the dot is
+        fs = s.f.size; base = s.y + fs * 1.02
+        def slot_x(sl): return (xs[sl] - s.dw * 0.75) if sl < L else (x + s.dw * 0.15)
+        if k < s.n or frac > 0:
+            x_from = slot_x(slot); x_to = slot_x(slot - 1) if slot - 1 >= 0 else x_from
+            dx = x_from + (x_to - x_from) * frac; dy = base - math.sin(math.pi * frac) * fs * 0.45
+        else:
+            dx, dy = slot_x(slot), base
+        r = fs * 0.075
+        d.ellipse([dx - r, dy - r, dx + r, dy + r], fill=red)
+        for h in range(min(done, s.n)):                                  # little arcs under finished hops
+            xa = slot_x(L - h); xb = slot_x(L - h - 1)
+            d.arc([xb, base + fs * 0.12, xa, base + fs * 0.42], 0, 180, fill=red, width=5)
+
+
 # ---------------- spec -> elements ----------------
 def build(spec, times, total):
     def at(v, delay=0.0):
@@ -295,6 +395,12 @@ def build(spec, times, total):
             elif ty == "stick":
                 ob = Stick(e.get("pose", "point"), e.get("x", 900), e["y"], e.get("h", 260), t0, t1,
                            e.get("bubble"), e.get("color", "ink"), e.get("presenter", False))
+            elif ty == "eq":
+                ob = Eq(e["text"], font("head", e.get("size", 120)), c, e["y"], t0, t1,
+                        [(m["mark"], at(m["at"], m.get("delay", 0.0))) for m in e.get("marks", [])])
+            elif ty == "hop":
+                ob = Hop(e["digits"], e["hops"], font("head", e.get("size", 110)), c, e["y"], t0, t1,
+                         e.get("prefix", ""), at(e["hop_at"], e.get("hop_delay", 0.0)) if "hop_at" in e else None)
             elif ty == "card":
                 ob = Card(e.get("label", "note:"), e["lines"], e.get("x", 150), e["y"], e.get("w", 780), t0, t1)
             else:
