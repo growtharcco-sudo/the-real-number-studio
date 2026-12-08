@@ -43,3 +43,4 @@ India Edition: at most 1 in 7 posts.
 | Crypto Clearly | All of crypto is about 56% of Nvidia | ~$2.1T crypto (Dec 2) vs $3.78T Nvidia (Dec 1 close) | queued 076_crypto_vs_nvidia (2026-12-04 08:00 IST) |
 | How They Really Make Money | Visa keeps about 51 cents of every $1, lends nothing | $23.5B / $45.9B (Visa FY2026, Oct 27, 2026) | queued 077_visa_51_cents (2026-12-04 22:00 IST) |
 | Myth vs Math | Tulip mania: 0 bankruptcies a historian could find | 5,000 guilders top bulb; ~350 traders (Goldgar via History.com, History Today) | queued 082_tulip_myth (2026-12-10 08:00 IST) |
+| The Collapse | Enron: $90.75 to 26 cents in about 15 months | $1,000 at peak = $2.87 (History.com, Britannica, ABA Journal) | queued 083_enron_26_cents (2026-12-10 22:00 IST) |

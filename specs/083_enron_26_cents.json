@@ -1,0 +1,508 @@
+{
+ "id": "083_enron_26_cents",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "The Collapse",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "caption_keywords": [
+  "Enron",
+  "debts",
+  "losses",
+  "bankruptcy",
+  "pension",
+  "auditor",
+  "peak"
+ ],
+ "phrases": [
+  {
+   "say": "Ninety dollars seventy-five. Then twenty-six cents. That's Enron, in about fifteen months.",
+   "cap": "$90.75. Then 26 cents. That's Enron, in about 15 months.",
+   "pause": 0.4
+  },
+  {
+   "say": "In 2000, Enron hit number seven on the Fortune five hundred, with twenty-one thousand employees.",
+   "cap": "In 2000, Enron hit #7 on the Fortune 500, with 21,000 employees.",
+   "pause": 0.3
+  },
+  {
+   "say": "The trick? It hid debts and losses inside side partnerships, so the books looked amazing.",
+   "cap": "The trick? It hid debts and losses inside side partnerships, so the books looked amazing.",
+   "pause": 0.3
+  },
+  {
+   "say": "In October 2001, it reported a six hundred thirty-eight million dollar quarterly loss.",
+   "cap": "In October 2001, it reported a $638 million quarterly loss.",
+   "pause": 0.3
+  },
+  {
+   "say": "December second: bankruptcy. The biggest in U S history, at the time. About five thousand six hundred jobs, gone.",
+   "cap": "December 2: bankruptcy. The biggest in US history, at the time. About 5,600 jobs, gone.",
+   "pause": 0.3
+  },
+  {
+   "say": "Employee retirement savings were mostly Enron stock. Almost two point one billion dollars in pension plans, gone.",
+   "cap": "Employee retirement savings were mostly Enron stock. Almost $2.1 billion in pension plans, gone.",
+   "pause": 0.3
+  },
+  {
+   "say": "And a thousand dollars of Enron stock at the peak? By November thirtieth, 2001: two dollars and eighty-seven cents.",
+   "cap": "And $1,000 of Enron stock at the peak? By November 30, 2001: $2.87.",
+   "pause": 0.4
+  },
+  {
+   "say": "The real number isn't ninety dollars. It's twenty-six cents. Follow for more.",
+   "cap": "The real number isn't $90. It's 26 cents. Follow for more.",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "$90.75",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "to 26 cents",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "The Collapse · Enron, 2000 to 2001",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "Enron in 2000:",
+     "y": 360,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "#7 on the Fortune 500",
+     "y": 465,
+     "at": 1,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "21,000 employees",
+     "y": 565,
+     "at": 1,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "peak stock: $90.75",
+     "y": 665,
+     "at": 1,
+     "size": 58,
+     "id": "f1"
+    },
+    {
+     "type": "highlight",
+     "of": "f1",
+     "at": 1,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "cheer",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "the trick:",
+     "y": 360,
+     "at": 2,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "debts and losses moved",
+     "y": 465,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "into side partnerships",
+     "y": 565,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "the books looked amazing",
+     "y": 665,
+     "at": 2,
+     "size": 58,
+     "id": "f2"
+    },
+    {
+     "type": "highlight",
+     "of": "f2",
+     "at": 2,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "until": 4,
+   "els": [
+    {
+     "type": "text",
+     "text": "Q3 2001 loss:",
+     "y": 370,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 638,
+     "prefix": "$",
+     "suffix": "M",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 3,
+     "id": "n3"
+    },
+    {
+     "type": "underline",
+     "of": "n3",
+     "color": "red",
+     "at": 3,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "+ a $1.2B equity cut",
+     "y": 760,
+     "at": 3,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "els": [
+    {
+     "type": "text",
+     "text": "Dec 2, 2001:",
+     "y": 360,
+     "at": 4,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "Chapter 11 bankruptcy",
+     "y": 465,
+     "at": 4,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "biggest in US history (then)",
+     "y": 565,
+     "at": 4,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "about 5,600 jobs gone",
+     "y": 665,
+     "at": 4,
+     "size": 58,
+     "id": "f4"
+    },
+    {
+     "type": "highlight",
+     "of": "f4",
+     "at": 4,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "shrug",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "els": [
+    {
+     "type": "text",
+     "text": "pension plans wiped out:",
+     "y": 370,
+     "at": 5,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 2.1,
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 5,
+     "id": "n5"
+    },
+    {
+     "type": "underline",
+     "of": "n5",
+     "color": "red",
+     "at": 5,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "almost",
+     "y": 760,
+     "at": 5,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "els": [
+    {
+     "type": "text",
+     "text": "$1,000 at the peak became:",
+     "y": 370,
+     "at": 6,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 2.87,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 2,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 6,
+     "id": "n6"
+    },
+    {
+     "type": "underline",
+     "of": "n6",
+     "color": "red",
+     "at": 6,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "Nov 30, 2001 close",
+     "y": 760,
+     "at": 6,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "Peak $90.75 (Aug 2000), $0.26",
+      "(Nov 30, 2001). Sources: History.com,",
+      "Britannica, ABA Journal.",
+      "Not financial advice."
+     ],
+     "y": 350,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 7,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 7,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 7,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 7
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "Enron's stock, Nov 30, 2001:",
+  "big": "26¢",
+  "sub": "down from $90.75",
+  "date": "The Collapse",
+  "big_color": "red",
+  "big_size": 220
+ },
+ "sources": [
+  {
+   "claim": "History.com, 'Enron files for bankruptcy' (This Day in History, Dec 2): stock fell 'from $90.75 in August 2000' to '$0.26 by closing on November 30, 2001'; 'rose as high as number seven on Fortune magazine's list'; 'In 2000, the company employed 21,000 people'; collapse 'wiped out some 5,600 jobs'; 'liquidated almost $2.1 billion in pension plans'; Enron 'inflated its earnings by hiding debts and losses in subsidiary partnerships'. Fetched Dec 9, 2026 IST.",
+   "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy"
+  },
+  {
+   "claim": "Britannica, Enron scandal, Downfall and bankruptcy: in October 2001 Enron announced 'a $638 million loss for the third quarter and take a $1.2 billion reduction in shareholder equity'; 'On December 2, 2001, Enron filed for Chapter 11 bankruptcy protection'; employees' 401(k)s 'mainly tied to the company stock'. Fetched Dec 9, 2026 IST.",
+   "url": "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy"
+  },
+  {
+   "claim": "ABA Journal, 'Dec. 2, 2001: Enron files for bankruptcy': 'the largest corporate bankruptcy claim until that point in history'; stock 'had bottomed out at 26 cents'. Fetched Dec 9, 2026 IST.",
+   "url": "https://abajournal.com/magazine/article/dec_2_2001_enron_files_for_bankruptcy"
+  },
+  {
+   "claim": "Benzinga, This Day In Market History: 'When the market closed on Friday Nov. 30, 2001, Enron's stock price was just 26 cents'; largest U.S. bankruptcy at the time (WorldCom larger in July 2002). Fetched Dec 9, 2026 IST.",
+   "url": "https://benzinga.com/z/24405944"
+  },
+  {
+   "claim": "Python, Dec 9, 2026 IST: $1,000 x 0.26 / 90.75 = $2.87 (hypothetical, peak to Nov 30, 2001 close, a 99.71% fall); Aug 2000 to Nov 30, 2001 = about 15 to 16 months; 2026 - 2001 = 25 years.",
+   "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-10T22:00:00+05:30",
+  "instagram_caption": "Enron's stock went from $90.75 to 26 cents in about 15 months.\n\nIn 2000 Enron reached No. 7 on the Fortune 500 with 21,000 employees, while hiding debts and losses in side partnerships. In October 2001 it reported a $638 million quarterly loss and a $1.2 billion cut to shareholder equity. On Dec 2, 2001, 25 years ago this month, it filed the largest US bankruptcy up to that time. About 5,600 jobs and almost $2.1 billion in pension plans were wiped out. $1,000 of stock at the peak was worth about $2.87 by Nov 30, 2001 (hypothetical; past results don't guarantee future returns).\n\nWhat would you have checked before trusting those numbers?\n\nSource: History.com, Britannica, ABA Journal. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#enron #thecollapse #corporatefraud #moneyhistory #therealnumber",
+  "youtube_title": "Enron: $90.75 to 26 Cents in 15 Months",
+  "youtube_description": "Enron's stock peaked at $90.75 in August 2000 and closed at $0.26 on Nov 30, 2001. In 2000 it ranked as high as No. 7 on the Fortune 500 with 21,000 employees, while hiding debts and losses in subsidiary partnerships. In October 2001 it reported a $638 million third-quarter loss and a $1.2 billion reduction in shareholder equity, and on Dec 2, 2001 it filed for Chapter 11, the largest US bankruptcy up to that time. About 5,600 jobs and almost $2.1 billion in pension plans were wiped out. A hypothetical $1,000 at the peak was worth about $2.87 at the Nov 30, 2001 close. Past results don't guarantee future returns. Education only, not financial advice. AI narration.\n\nSources: History.com https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy · Britannica https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy · ABA Journal https://abajournal.com/magazine/article/dec_2_2001_enron_files_for_bankruptcy · Benzinga https://benzinga.com/z/24405944\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#enron #corporatefraud #moneyhistory",
+  "youtube_tags": [
+   "Enron",
+   "Enron scandal",
+   "corporate collapse",
+   "bankruptcy",
+   "the real number"
+  ]
+ }
+}
