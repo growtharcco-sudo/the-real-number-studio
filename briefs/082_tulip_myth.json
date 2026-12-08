@@ -1,0 +1,133 @@
+{
+ "id": "082_tulip_myth",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Myth vs Math",
+ "speed": 1.1,
+ "keywords": [
+  "tulip",
+  "mania",
+  "bulb",
+  "house",
+  "bankrupt",
+  "historian",
+  "myth"
+ ],
+ "beats": [
+  {
+   "say": "The story goes: tulip mania ruined thousands of Dutch merchants in sixteen thirty-seven. Wait for the real number.",
+   "cap": "The story goes: tulip mania ruined thousands of Dutch merchants in 1637. Wait for the real number.",
+   "pause": 0.4,
+   "show": {
+    "kind": "hook",
+    "big": "1637",
+    "sub": "the famous tulip crash",
+    "date": "Myth vs Math",
+    "color": "red",
+    "pose": "point"
+   }
+  },
+  {
+   "say": "The top price historian Anne Goldgar found? Five thousand guilders for a bulb. About a nice house.",
+   "cap": "The top price historian Anne Goldgar found? 5,000 guilders for a bulb. About a nice house.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "top bulb price found:",
+    "value": 5000,
+    "suffix": " fl",
+    "note": "guilders · about a nice house",
+    "color": "blue",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "For a flower!",
+   "cap": "For a flower!",
+   "pause": 0.35
+  },
+  {
+   "say": "But she found only about three hundred fifty people in the trade. And just thirty-seven big spenders.",
+   "cap": "But she found only about 350 people in the trade. And just 37 big spenders.",
+   "pause": 0.3,
+   "show": {
+    "kind": "facts",
+    "label": "what the records show:",
+    "lines": [
+     "about 350 people in the trade",
+     "37 big spenders",
+     "economy: no real effect"
+    ],
+    "pose": "think"
+   }
+  },
+  {
+   "say": "Her verdict on the Dutch economy? No real effect.",
+   "cap": "Her verdict on the Dutch economy? No real effect.",
+   "pause": 0.35
+  },
+  {
+   "say": "And people bankrupted by tulips? She couldn't find a single one.",
+   "cap": "And people bankrupted by tulips? She couldn't find a single one.",
+   "pause": 0.4,
+   "show": {
+    "kind": "number",
+    "label": "tulip bankruptcies found:",
+    "value": 0,
+    "note": "Anne Goldgar's research",
+    "color": "red",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "The real number isn't thousands ruined. It's zero found. Follow for more.",
+   "cap": "The real number isn't thousands ruined. It's zero found. Follow for more.",
+   "pause": 0.5,
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "Anne Goldgar, Tulipmania",
+     "(History Today, 2007).",
+     "Also: History.com, Smithsonian.",
+     "Education only."
+    ],
+    "pose": "point"
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "tulip bankruptcies found:",
+  "big": "0",
+  "sub": "the 1637 crash, checked",
+  "date": "Myth vs Math",
+  "big_color": "red",
+  "big_size": 220
+ },
+ "sources": [
+  {
+   "claim": "History.com (Dave Roos, updated May 27, 2025), on Anne Goldgar's research: 'The most expensive tulip receipts that Goldgar found were for 5,000 guilders, the going rate for a nice house in 1637'; 'I only identified about 350 people who were involved in the trade'; she 'wasn't able to find a single case of an individual who went bankrupt'; 'it caused no real effect on the economy whatsoever.' Fetched Dec 9, 2026 IST.",
+   "url": "https://www.history.com/articles/tulip-mania-financial-crash-holland"
+  },
+  {
+   "claim": "History Today (Anne Goldgar, June 2007): 'In the crash, most accounts inform us, thousands of merchants were bankrupted'; 'it is difficult to find any bankrupts at all associated with tulipmania'; 37 people spent more than f400; the bottom fell out of the market in February 1637. Fetched Dec 9, 2026 IST.",
+   "url": "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis"
+  },
+  {
+   "claim": "Smithsonian Magazine, 'There Never Was a Real Tulip Fever', quoting Goldgar: 'I couldn't find anybody that went bankrupt.' Fetched Dec 9, 2026 IST.",
+   "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-10T08:00:00+05:30",
+  "instagram_caption": "Tulip mania supposedly ruined thousands of Dutch merchants. A historian went looking for them.\n\nAnne Goldgar studied the records of the 1637 tulip trade. The top price she found was 5,000 guilders for a bulb, about the price of a nice house. But she identified only about 350 people in the trade, 37 big spenders, no real effect on the Dutch economy, and not a single person bankrupted by tulips.\n\nWhich money myth should we check next?\n\nSource: Anne Goldgar (History Today, 2007), History.com, Smithsonian. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#tulipmania #moneyhistory #bubbles #mythvsmath #therealnumber",
+  "youtube_title": "Tulip Mania Bankruptcies a Historian Could Find: Zero",
+  "youtube_description": "The popular story says the 1637 tulip crash ruined thousands of Dutch merchants. Historian Anne Goldgar studied the records: the most expensive receipts she found were 5,000 guilders for a bulb (about the price of a nice house), she identified about 350 people in the trade and 37 big spenders, found no real effect on the economy, and could not find a single person who went bankrupt from tulips. Education only, not financial advice. AI narration.\n\nSources: History.com https://www.history.com/articles/tulip-mania-financial-crash-holland · Anne Goldgar, History Today https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis · Smithsonian https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#tulipmania #moneyhistory #bubbles",
+  "youtube_tags": [
+   "tulip mania",
+   "financial bubbles",
+   "money history",
+   "myth",
+   "the real number"
+  ]
+ }
+}
