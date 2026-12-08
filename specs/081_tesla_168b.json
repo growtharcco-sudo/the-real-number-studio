@@ -1,0 +1,444 @@
+{
+ "id": "081_tesla_168b",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Money News",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "caption_keywords": [
+  "Tesla",
+  "SpaceX",
+  "merger",
+  "valuation",
+  "record",
+  "rally"
+ ],
+ "phrases": [
+  {
+   "say": "On Monday, Tesla lost one hundred sixty-eight billion dollars of market value. In one day.",
+   "cap": "On Monday, Tesla lost $168 billion of market value. In one day.",
+   "pause": 0.4
+  },
+  {
+   "say": "Why? Tesla and SpaceX called off their merger talks.",
+   "cap": "Why? Tesla and SpaceX called off their merger talks.",
+   "pause": 0.3
+  },
+  {
+   "say": "In a filing, Tesla said the two sides couldn't agree on terms, including valuation.",
+   "cap": "In a filing, Tesla said the two sides couldn't agree on terms, including valuation.",
+   "pause": 0.25
+  },
+  {
+   "say": "Its special committee? Dissolved. The advisers? Let go.",
+   "cap": "Its special committee? Dissolved. The advisers? Let go.",
+   "pause": 0.35
+  },
+  {
+   "say": "The stock fell ten point four percent, to three hundred sixty-eight dollars.",
+   "cap": "The stock fell 10.4%, to $368.",
+   "pause": 0.3
+  },
+  {
+   "say": "On average, that's about seven point two million dollars of value gone every second the market was open. Ouch.",
+   "cap": "On average, that's about $7.2 million of value gone every second the market was open. Ouch.",
+   "pause": 0.35
+  },
+  {
+   "say": "By Yahoo Finance's count, it's Tesla's biggest one-day loss ever. The old record? One hundred sixty-four billion, on November fifth.",
+   "cap": "By Yahoo Finance's count, it's Tesla's biggest one-day loss ever. The old record? $164 billion, on November 5.",
+   "pause": 0.3
+  },
+  {
+   "say": "And it erased the whole merger rally. The stock closed below where that run began.",
+   "cap": "And it erased the whole merger rally. The stock closed below where that run began.",
+   "pause": 0.4
+  },
+  {
+   "say": "The real number isn't the deal. It's one hundred sixty-eight billion dollars, gone in a day. Follow for more.",
+   "cap": "The real number isn't the deal. It's $168 billion, gone in a day. Follow for more.",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "-$168B",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "in one day",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "Money News · Tesla, Dec 7, 2026",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 4,
+   "els": [
+    {
+     "type": "text",
+     "text": "what happened:",
+     "y": 360,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "Tesla + SpaceX talks: off",
+     "y": 465,
+     "at": 1,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "no deal on terms or price",
+     "y": 565,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "committee dissolved",
+     "y": 665,
+     "at": 3,
+     "size": 58,
+     "id": "f1"
+    },
+    {
+     "type": "highlight",
+     "of": "f1",
+     "at": 3,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "els": [
+    {
+     "type": "text",
+     "text": "Tesla, Monday's close:",
+     "y": 370,
+     "at": 4,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 10.4,
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 4,
+     "id": "n4"
+    },
+    {
+     "type": "underline",
+     "of": "n4",
+     "color": "red",
+     "at": 4,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "closed at $368.12",
+     "y": 760,
+     "at": 4,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "els": [
+    {
+     "type": "text",
+     "text": "lost per trading second:",
+     "y": 370,
+     "at": 5,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 7.2,
+     "prefix": "$",
+     "suffix": "M",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 5,
+     "id": "n5"
+    },
+    {
+     "type": "underline",
+     "of": "n5",
+     "color": "red",
+     "at": 5,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "average over 6.5 hours",
+     "y": 760,
+     "at": 5,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shrug",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "els": [
+    {
+     "type": "text",
+     "text": "Tesla's worst days, in $:",
+     "y": 350,
+     "at": 6,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "Nov 5, 2026",
+     "y": 445,
+     "at": 6,
+     "size": 46,
+     "color": "grey",
+     "x": 135
+    },
+    {
+     "type": "bar",
+     "x": 135,
+     "y": 505,
+     "w": 707,
+     "color": "grey",
+     "at": 6,
+     "delay": 0.2
+    },
+    {
+     "type": "text",
+     "text": "-$164B",
+     "y": 550,
+     "at": 6,
+     "font": "head",
+     "size": 64,
+     "x": 135
+    },
+    {
+     "type": "text",
+     "text": "Dec 7, 2026",
+     "y": 645,
+     "at": 7,
+     "size": 46,
+     "color": "grey",
+     "x": 135
+    },
+    {
+     "type": "bar",
+     "x": 135,
+     "y": 705,
+     "w": 725,
+     "color": "red",
+     "at": 7,
+     "delay": 0.2
+    },
+    {
+     "type": "text",
+     "text": "-$168B",
+     "y": 750,
+     "at": 7,
+     "font": "head",
+     "size": 64,
+     "color": "red",
+     "x": 135,
+     "id": "c6"
+    },
+    {
+     "type": "highlight",
+     "of": "c6",
+     "at": 7,
+     "delay": 0.8
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "Tesla close, Dec 7, 2026:",
+      "$368.12, down 10.36%.",
+      "$168B: Yahoo Finance calc.",
+      "Not financial advice."
+     ],
+     "y": 350,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 8,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 8,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 8,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 8
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "Tesla lost this in one day:",
+  "big": "$168B",
+  "sub": "as SpaceX talks ended",
+  "date": "Money News · Dec 7, 2026",
+  "big_color": "red",
+  "big_size": 200
+ },
+ "sources": [
+  {
+   "claim": "Yahoo Finance (Jared Blikre, Dec 7, 2026): Tesla 'erased roughly $168 billion in market value, its biggest one-day loss ever, by Yahoo Finance calculations'; 'Tesla lost about $164 billion on Nov. 5'; the stock 'closed below where that run started'. Fetched Dec 9, 2026 IST.",
+   "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+  },
+  {
+   "claim": "The Motley Fool (RJ Fulton, Dec 7, 2026): Tesla and SpaceX called off merger talks; quote at close Dec 7: $368.12, -$42.53 (-10.36%). Fetched Dec 9, 2026 IST.",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/"
+  },
+  {
+   "claim": "Oilprice.com via Yahoo Finance (Dec 7, 2026), quoting Tesla's securities filing: committees 'have been unable to reach agreement on the terms, including, among other things, with respect to valuation'; Tesla 'has dissolved its special committee and terminated its advisers' engagements'. Fetched Dec 9, 2026 IST.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-180000595.html"
+  },
+  {
+   "claim": "Yahoo Finance (Brian Sozzi, Dec 8, 2026): Tesla close Dec 7 $368.12, -42.53 (-10.36%); companies terminated discussions on Monday. Fetched Dec 9, 2026 IST.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html"
+  },
+  {
+   "claim": "Python, Dec 9, 2026 IST: 42.53 / 410.65 = 10.36%; $168B / (6.5 h x 3,600 s) = $7.18M per second of the regular session (average).",
+   "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-09T18:30:00+05:30",
+  "instagram_caption": "Tesla lost about $168 billion of market value on Monday. In one day.\n\nTesla and SpaceX called off their merger talks on Dec 7, 2026. Tesla's filing said the two sides could not agree on terms, including valuation, and it dissolved its special committee. Tesla closed at $368.12, down 10.36%. By Yahoo Finance's calculations that was about $168 billion, Tesla's biggest one-day loss ever, above the $164 billion it lost on Nov 5. On average that is about $7.2 million for every second of the trading day.\n\nDid you see this coming?\n\nSource: Tesla filing via Oilprice.com, Yahoo Finance, The Motley Fool (Dec 7 and 8, 2026). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#tesla #spacex #stockmarket #moneynews #therealnumber",
+  "youtube_title": "Tesla Lost $168 Billion in One Day. Here's Why",
+  "youtube_description": "On Dec 7, 2026, Tesla and SpaceX called off their merger talks. Tesla's filing said the committees could not agree on terms, including valuation, and Tesla dissolved its special committee. Tesla closed at $368.12, down 10.36%, erasing roughly $168 billion of market value, its biggest one-day loss ever by Yahoo Finance's calculations (previous record about $164 billion on Nov 5, 2026). Averaged over the 6.5-hour session, that is about $7.2 million a second. Education only, not financial advice. AI narration.\n\nSources: Yahoo Finance https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html · The Motley Fool https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/ · Tesla filing via Oilprice.com https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-180000595.html\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#tesla #spacex #stockmarket",
+  "youtube_tags": [
+   "Tesla",
+   "SpaceX",
+   "Tesla stock",
+   "merger",
+   "the real number"
+  ]
+ }
+}
