@@ -1,0 +1,400 @@
+{
+ "id": "080_more_hundreds",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Money Machine",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "caption_keywords": [
+  "hundred",
+  "Fed",
+  "cash",
+  "abroad",
+  "lasts",
+  "circulation"
+ ],
+ "phrases": [
+  {
+   "say": "There are more hundred dollar bills than one dollar bills. Wait, what?",
+   "cap": "There are more $100 bills than $1 bills. Wait, what?",
+   "pause": 0.4
+  },
+  {
+   "say": "At the end of 2025, the Fed counted fifteen point two billion one dollar notes out there.",
+   "cap": "At the end of 2025, the Fed counted 15.2 billion $1 notes out there.",
+   "pause": 0.3
+  },
+  {
+   "say": "Hundreds? Nineteen point nine billion.",
+   "cap": "$100s? 19.9 billion.",
+   "pause": 0.35
+  },
+  {
+   "say": "Why? Up to half of all U S cash, by value, is estimated to be held abroad.",
+   "cap": "Why? Up to half of all US cash, by value, is estimated to be held abroad.",
+   "pause": 0.25
+  },
+  {
+   "say": "A one lasts about seven years. A hundred, about twenty-four.",
+   "cap": "A $1 lasts about 7 years. A $100, about 24.",
+   "pause": 0.4
+  },
+  {
+   "say": "So hundreds are eighty-three percent of all U S cash by value.",
+   "cap": "So $100s are 83% of all US cash by value.",
+   "pause": 0.4
+  },
+  {
+   "say": "The real number isn't one dollar. It's nineteen point nine billion hundreds. Follow for more.",
+   "cap": "The real number isn't $1. It's 19.9 billion $100s. Follow for more.",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "$100s",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "outnumber $1 bills",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "Federal Reserve · end of 2025",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "$1 notes in circulation:",
+     "y": 370,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 15.2,
+     "prefix": "",
+     "suffix": "B",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 1,
+     "id": "n1"
+    },
+    {
+     "type": "underline",
+     "of": "n1",
+     "color": "blue",
+     "at": 1,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "Dec 31, 2025",
+     "y": 760,
+     "at": 1,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "$100 notes:",
+     "y": 370,
+     "at": 2,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 19.9,
+     "prefix": "",
+     "suffix": "B",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 2,
+     "id": "n2"
+    },
+    {
+     "type": "underline",
+     "of": "n2",
+     "color": "red",
+     "at": 2,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "4.7 billion more",
+     "y": 760,
+     "at": 2,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "els": [
+    {
+     "type": "text",
+     "text": "why so many?",
+     "y": 360,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "up to half held abroad",
+     "y": 465,
+     "at": 3,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "a $1 lasts about 7 years",
+     "y": 565,
+     "at": 4,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "a $100 lasts about 24",
+     "y": 665,
+     "at": 4,
+     "size": 58,
+     "id": "f3"
+    },
+    {
+     "type": "highlight",
+     "of": "f3",
+     "at": 4,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "els": [
+    {
+     "type": "text",
+     "text": "share of all US cash value:",
+     "y": 370,
+     "at": 5,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 83,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 5,
+     "id": "n5"
+    },
+    {
+     "type": "underline",
+     "of": "n5",
+     "color": "red",
+     "at": 5,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "$1.99T of $2.39T",
+     "y": 760,
+     "at": 5,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "Fed: notes in circulation,",
+      "Dec 31, 2025.",
+      "Lifespans: Fed, May 2025.",
+      "Education only."
+     ],
+     "y": 350,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 6,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 6,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 6,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 6
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "more of these than $1 bills:",
+  "big": "$100",
+  "sub": "19.9 billion of them",
+  "date": "Federal Reserve, end of 2025",
+  "big_color": "red",
+  "big_size": 200
+ },
+ "sources": [
+  {
+   "claim": "Federal Reserve, Currency in Circulation: Volume (as of Dec 31, 2025; last update Mar 6, 2026): $1 notes 15.2 billion, $100 notes 19.9 billion, total 56.6 billion. Fetched Dec 9, 2026 IST.",
+   "url": "https://www.federalreserve.gov/paymentsystems/coin_currcircvolume.htm"
+  },
+  {
+   "claim": "Federal Reserve, Currency in Circulation: Value (Dec 31, 2025; last update Mar 5, 2026): total $2,394.9 billion, $100 notes $1,988.8 billion. Fetched Dec 9, 2026 IST.",
+   "url": "https://federalreserve.gov/paymentsystems/coin_currcircvalue.htm"
+  },
+  {
+   "claim": "Federal Reserve FAQ, estimated lifespans as of May 2025: $1 7.2 years, $100 24.0 years. Fetched Dec 9, 2026 IST.",
+   "url": "https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm"
+  },
+  {
+   "claim": "U.S. Currency Education Program (Fed): 'As much as one-half of the value of U.S. currency is estimated to be circulating abroad.' Fetched Dec 9, 2026 IST.",
+   "url": "https://www.uscurrency.gov/life-cycle/data/circulation"
+  },
+  {
+   "claim": "Python, Dec 9, 2026 IST: 19.9 - 15.2 = 4.7 billion more $100 notes; 1,988.8 / 2,394.9 = 83.0% of value in $100 notes.",
+   "url": "https://www.federalreserve.gov/paymentsystems/coin_currcircvolume.htm"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-09T08:00:00+05:30",
+  "instagram_caption": "There are more $100 bills in circulation than $1 bills.\n\nAt the end of 2025 the Federal Reserve counted 15.2 billion $1 notes and 19.9 billion $100 notes in circulation. By value, $100 notes were $1.99 trillion of $2.39 trillion, about 83% of all US cash. Up to half of US currency by value is estimated to be held abroad, and a $100 note lasts about 24 years versus about 7.2 for a $1 (Fed estimates, May 2025).\n\nWhen did you last hold a $100 bill?\n\nSource: Federal Reserve, currency in circulation (Dec 31, 2025). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#money #cash #federalreserve #moneyfacts #therealnumber",
+  "youtube_title": "There Are More $100 Bills Than $1 Bills",
+  "youtube_description": "As of Dec 31, 2025, the Federal Reserve counted 15.2 billion $1 notes and 19.9 billion $100 notes in circulation. $100 notes were $1,988.8 billion of $2,394.9 billion in currency, about 83% by value. As much as half of US currency by value is estimated to circulate abroad, and the Fed estimates a $100 note lasts about 24 years versus 7.2 years for a $1 (May 2025). Education only, not financial advice. AI narration.\n\nSources: Fed currency in circulation (volume) https://www.federalreserve.gov/paymentsystems/coin_currcircvolume.htm · Fed currency in circulation (value) https://federalreserve.gov/paymentsystems/coin_currcircvalue.htm · Fed lifespan FAQ https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm · US Currency Education Program https://www.uscurrency.gov/life-cycle/data/circulation\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#money #cash #federalreserve",
+  "youtube_tags": [
+   "100 dollar bill",
+   "US currency",
+   "Federal Reserve",
+   "cash",
+   "the real number"
+  ]
+ }
+}

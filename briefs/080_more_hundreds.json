@@ -1,0 +1,152 @@
+{
+ "id": "080_more_hundreds",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Money Machine",
+ "speed": 1.1,
+ "keywords": [
+  "hundred",
+  "Fed",
+  "cash",
+  "abroad",
+  "lasts",
+  "circulation"
+ ],
+ "beats": [
+  {
+   "say": "There are more hundred dollar bills than one dollar bills. Wait, what?",
+   "cap": "There are more $100 bills than $1 bills. Wait, what?",
+   "pause": 0.4,
+   "show": {
+    "kind": "hook",
+    "big": "$100s",
+    "sub": "outnumber $1 bills",
+    "date": "Federal Reserve · end of 2025",
+    "color": "red",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "At the end of 2025, the Fed counted fifteen point two billion one dollar notes out there.",
+   "cap": "At the end of 2025, the Fed counted 15.2 billion $1 notes out there.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "$1 notes in circulation:",
+    "value": 15.2,
+    "decimals": 1,
+    "suffix": "B",
+    "note": "Dec 31, 2025",
+    "color": "blue",
+    "pose": "think"
+   }
+  },
+  {
+   "say": "Hundreds? Nineteen point nine billion.",
+   "cap": "$100s? 19.9 billion.",
+   "pause": 0.35,
+   "show": {
+    "kind": "number",
+    "label": "$100 notes:",
+    "value": 19.9,
+    "decimals": 1,
+    "suffix": "B",
+    "note": "4.7 billion more",
+    "color": "red",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "Why? Up to half of all U S cash, by value, is estimated to be held abroad.",
+   "cap": "Why? Up to half of all US cash, by value, is estimated to be held abroad.",
+   "pause": 0.25,
+   "show": {
+    "kind": "facts",
+    "label": "why so many?",
+    "lines": [
+     "up to half held abroad",
+     "a $1 lasts about 7 years",
+     "a $100 lasts about 24"
+    ],
+    "pose": "think"
+   }
+  },
+  {
+   "say": "A one lasts about seven years. A hundred, about twenty-four.",
+   "cap": "A $1 lasts about 7 years. A $100, about 24.",
+   "pause": 0.4
+  },
+  {
+   "say": "So hundreds are eighty-three percent of all U S cash by value.",
+   "cap": "So $100s are 83% of all US cash by value.",
+   "pause": 0.4,
+   "show": {
+    "kind": "number",
+    "label": "share of all US cash value:",
+    "value": 83,
+    "suffix": "%",
+    "note": "$1.99T of $2.39T",
+    "color": "red",
+    "pose": "point"
+   }
+  },
+  {
+   "say": "The real number isn't one dollar. It's nineteen point nine billion hundreds. Follow for more.",
+   "cap": "The real number isn't $1. It's 19.9 billion $100s. Follow for more.",
+   "pause": 0.5,
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "Fed: notes in circulation,",
+     "Dec 31, 2025.",
+     "Lifespans: Fed, May 2025.",
+     "Education only."
+    ],
+    "pose": "point"
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "more of these than $1 bills:",
+  "big": "$100",
+  "sub": "19.9 billion of them",
+  "date": "Federal Reserve, end of 2025",
+  "big_color": "red",
+  "big_size": 200
+ },
+ "sources": [
+  {
+   "claim": "Federal Reserve, Currency in Circulation: Volume (as of Dec 31, 2025; last update Mar 6, 2026): $1 notes 15.2 billion, $100 notes 19.9 billion, total 56.6 billion. Fetched Dec 9, 2026 IST.",
+   "url": "https://www.federalreserve.gov/paymentsystems/coin_currcircvolume.htm"
+  },
+  {
+   "claim": "Federal Reserve, Currency in Circulation: Value (Dec 31, 2025; last update Mar 5, 2026): total $2,394.9 billion, $100 notes $1,988.8 billion. Fetched Dec 9, 2026 IST.",
+   "url": "https://federalreserve.gov/paymentsystems/coin_currcircvalue.htm"
+  },
+  {
+   "claim": "Federal Reserve FAQ, estimated lifespans as of May 2025: $1 7.2 years, $100 24.0 years. Fetched Dec 9, 2026 IST.",
+   "url": "https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm"
+  },
+  {
+   "claim": "U.S. Currency Education Program (Fed): 'As much as one-half of the value of U.S. currency is estimated to be circulating abroad.' Fetched Dec 9, 2026 IST.",
+   "url": "https://www.uscurrency.gov/life-cycle/data/circulation"
+  },
+  {
+   "claim": "Python, Dec 9, 2026 IST: 19.9 - 15.2 = 4.7 billion more $100 notes; 1,988.8 / 2,394.9 = 83.0% of value in $100 notes.",
+   "url": "https://www.federalreserve.gov/paymentsystems/coin_currcircvolume.htm"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-09T08:00:00+05:30",
+  "instagram_caption": "There are more $100 bills in circulation than $1 bills.\n\nAt the end of 2025 the Federal Reserve counted 15.2 billion $1 notes and 19.9 billion $100 notes in circulation. By value, $100 notes were $1.99 trillion of $2.39 trillion, about 83% of all US cash. Up to half of US currency by value is estimated to be held abroad, and a $100 note lasts about 24 years versus about 7.2 for a $1 (Fed estimates, May 2025).\n\nWhen did you last hold a $100 bill?\n\nSource: Federal Reserve, currency in circulation (Dec 31, 2025). Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#money #cash #federalreserve #moneyfacts #therealnumber",
+  "youtube_title": "There Are More $100 Bills Than $1 Bills",
+  "youtube_description": "As of Dec 31, 2025, the Federal Reserve counted 15.2 billion $1 notes and 19.9 billion $100 notes in circulation. $100 notes were $1,988.8 billion of $2,394.9 billion in currency, about 83% by value. As much as half of US currency by value is estimated to circulate abroad, and the Fed estimates a $100 note lasts about 24 years versus 7.2 years for a $1 (May 2025). Education only, not financial advice. AI narration.\n\nSources: Fed currency in circulation (volume) https://www.federalreserve.gov/paymentsystems/coin_currcircvolume.htm · Fed currency in circulation (value) https://federalreserve.gov/paymentsystems/coin_currcircvalue.htm · Fed lifespan FAQ https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm · US Currency Education Program https://www.uscurrency.gov/life-cycle/data/circulation\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#money #cash #federalreserve",
+  "youtube_tags": [
+   "100 dollar bill",
+   "US currency",
+   "Federal Reserve",
+   "cash",
+   "the real number"
+  ]
+ }
+}
