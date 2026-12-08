@@ -1,0 +1,551 @@
+{
+ "id": "079_percent_flip",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Money Math",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "phrases": [
+  {
+   "say": "Quick. What's eight percent of twenty-five?",
+   "cap": "Quick. What's 8% of 25?",
+   "pause": 0.5
+  },
+  {
+   "say": "Most people freeze. But there's a cheat code.",
+   "pause": 0.4
+  },
+  {
+   "say": "Percentages flip. X percent of Y is the same as Y percent of X.",
+   "cap": "Percentages flip. x% of y is the same as y% of x.",
+   "pause": 0.45
+  },
+  {
+   "say": "So eight percent of twenty-five is twenty-five percent of eight.",
+   "cap": "So 8% of 25 is 25% of 8.",
+   "pause": 0.3
+  },
+  {
+   "say": "A quarter of eight. Two.",
+   "cap": "A quarter of 8. 2.",
+   "pause": 0.55
+  },
+  {
+   "say": "Four percent of seventy-five.",
+   "cap": "4% of 75.",
+   "pause": 0.3
+  },
+  {
+   "say": "Flip it. Seventy-five percent of four. Three quarters of four. Three.",
+   "cap": "Flip it. 75% of 4. Three quarters of 4. 3.",
+   "pause": 0.55
+  },
+  {
+   "say": "Sixteen percent of fifty.",
+   "cap": "16% of 50.",
+   "pause": 0.3
+  },
+  {
+   "say": "Flip it. Fifty percent of sixteen. Half of sixteen. Eight.",
+   "cap": "Flip it. 50% of 16. Half of 16. 8.",
+   "pause": 0.55
+  },
+  {
+   "say": "Boss level. Twelve percent of two hundred.",
+   "cap": "Boss level. 12% of 200.",
+   "pause": 0.3
+  },
+  {
+   "say": "Flip it. Two hundred percent of twelve. Just double twelve. Twenty-four.",
+   "cap": "Flip it. 200% of 12. Just double 12. 24.",
+   "pause": 0.55
+  },
+  {
+   "say": "Why does it work? Both sides are the same two numbers multiplied, then divided by a hundred.",
+   "pause": 0.3
+  },
+  {
+   "say": "Same numbers, same answer.",
+   "pause": 0.5
+  },
+  {
+   "say": "Use it for tips, discounts and interest rates.",
+   "pause": 0.35
+  },
+  {
+   "say": "Which one surprised you? Follow for the next trick.",
+   "pause": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "until": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "8% of 25 = ?",
+     "y": 420,
+     "at": -1,
+     "font": "head",
+     "size": 128
+    },
+    {
+     "type": "text",
+     "text": "most people freeze...",
+     "y": 640,
+     "at": 1,
+     "font": "hand",
+     "size": 64,
+     "color": "grey"
+    },
+    {
+     "type": "text",
+     "text": "cheat code:",
+     "y": 740,
+     "at": 1,
+     "font": "hand",
+     "size": 70,
+     "color": "red",
+     "delay": 1.4
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "els": [
+    {
+     "type": "text",
+     "text": "x% of y = y% of x",
+     "y": 350,
+     "at": 2,
+     "font": "head",
+     "size": 88,
+     "color": "red",
+     "id": "rule"
+    },
+    {
+     "type": "underline",
+     "of": "rule",
+     "color": "red",
+     "at": 2,
+     "delay": 1.5
+    },
+    {
+     "type": "text",
+     "text": "8% of 25",
+     "y": 470,
+     "at": 3,
+     "font": "head",
+     "size": 96
+    },
+    {
+     "type": "text",
+     "text": "flip it!",
+     "y": 590,
+     "at": 3,
+     "font": "hand",
+     "size": 60,
+     "color": "red",
+     "rot": -3,
+     "delay": 1.2
+    },
+    {
+     "type": "text",
+     "text": "25% of 8",
+     "y": 675,
+     "at": 3,
+     "font": "head",
+     "size": 96,
+     "color": "blue",
+     "delay": 1.6
+    },
+    {
+     "type": "text",
+     "text": "a quarter of 8 = 2",
+     "y": 800,
+     "at": 4,
+     "font": "head",
+     "size": 70,
+     "color": "green",
+     "delay": 1.0
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "els": [
+    {
+     "type": "text",
+     "text": "#2  4% of 75",
+     "y": 330,
+     "at": 5,
+     "font": "hand",
+     "size": 54,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "4% of 75",
+     "y": 400,
+     "at": 5,
+     "font": "head",
+     "size": 120
+    },
+    {
+     "type": "text",
+     "text": "flip it!",
+     "y": 520,
+     "at": 6,
+     "font": "hand",
+     "size": 60,
+     "color": "red",
+     "rot": -3
+    },
+    {
+     "type": "text",
+     "text": "75% of 4",
+     "y": 615,
+     "at": 6,
+     "font": "head",
+     "size": 96,
+     "color": "blue",
+     "delay": 0.5,
+     "id": "fl2"
+    },
+    {
+     "type": "underline",
+     "of": "fl2",
+     "color": "blue",
+     "at": 6,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "¾ of 4 = 3",
+     "y": 780,
+     "at": 6,
+     "font": "head",
+     "size": 70,
+     "color": "green",
+     "delay": 2.2
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "until": 9,
+   "els": [
+    {
+     "type": "text",
+     "text": "#3  16% of 50",
+     "y": 330,
+     "at": 7,
+     "font": "hand",
+     "size": 54,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "16% of 50",
+     "y": 400,
+     "at": 7,
+     "font": "head",
+     "size": 120
+    },
+    {
+     "type": "text",
+     "text": "flip it!",
+     "y": 520,
+     "at": 8,
+     "font": "hand",
+     "size": 60,
+     "color": "red",
+     "rot": -3
+    },
+    {
+     "type": "text",
+     "text": "50% of 16",
+     "y": 615,
+     "at": 8,
+     "font": "head",
+     "size": 96,
+     "color": "blue",
+     "delay": 0.5,
+     "id": "fl3"
+    },
+    {
+     "type": "underline",
+     "of": "fl3",
+     "color": "blue",
+     "at": 8,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "half of 16 = 8",
+     "y": 780,
+     "at": 8,
+     "font": "head",
+     "size": 70,
+     "color": "green",
+     "delay": 2.2
+    },
+    {
+     "type": "stick",
+     "pose": "cheer",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "els": [
+    {
+     "type": "text",
+     "text": "#4  boss level",
+     "y": 330,
+     "at": 9,
+     "font": "hand",
+     "size": 54,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "12% of 200",
+     "y": 400,
+     "at": 9,
+     "font": "head",
+     "size": 120
+    },
+    {
+     "type": "text",
+     "text": "flip it!",
+     "y": 520,
+     "at": 10,
+     "font": "hand",
+     "size": 60,
+     "color": "red",
+     "rot": -3
+    },
+    {
+     "type": "text",
+     "text": "200% of 12",
+     "y": 615,
+     "at": 10,
+     "font": "head",
+     "size": 96,
+     "color": "blue",
+     "delay": 0.5,
+     "id": "fl4"
+    },
+    {
+     "type": "underline",
+     "of": "fl4",
+     "color": "blue",
+     "at": 10,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "double 12 = 24",
+     "y": 780,
+     "at": 10,
+     "font": "head",
+     "size": 70,
+     "color": "green",
+     "delay": 2.2
+    },
+    {
+     "type": "stick",
+     "pose": "shrug",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "els": [
+    {
+     "type": "text",
+     "text": "why it works:",
+     "y": 330,
+     "at": 11,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "8 × 25 ÷ 100 = 2",
+     "y": 430,
+     "at": 11,
+     "font": "head",
+     "size": 92,
+     "delay": 2.0
+    },
+    {
+     "type": "text",
+     "text": "25 × 8 ÷ 100 = 2",
+     "y": 560,
+     "at": 11,
+     "font": "head",
+     "size": 92,
+     "color": "blue",
+     "delay": 3.2
+    },
+    {
+     "type": "text",
+     "text": "same numbers, same answer",
+     "y": 720,
+     "at": 12,
+     "font": "hand",
+     "size": 64,
+     "color": "red",
+     "id": "same"
+    },
+    {
+     "type": "highlight",
+     "of": "same",
+     "at": 12,
+     "delay": 0.5
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 11
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "text",
+     "text": "x% of y = y% of x",
+     "y": 330,
+     "at": 13,
+     "font": "head",
+     "size": 90,
+     "color": "red",
+     "id": "r2"
+    },
+    {
+     "type": "underline",
+     "of": "r2",
+     "color": "red",
+     "at": 13,
+     "delay": 0.4
+    },
+    {
+     "type": "text",
+     "text": "tips · discounts · interest",
+     "y": 460,
+     "at": 13,
+     "font": "hand",
+     "size": 62,
+     "color": "blue",
+     "delay": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Which one surprised you?",
+     "y": 590,
+     "at": 14,
+     "font": "head",
+     "size": 66
+    },
+    {
+     "type": "text",
+     "text": "follow The Real Number",
+     "y": 700,
+     "at": 14,
+     "font": "hand",
+     "size": 64,
+     "color": "blue",
+     "delay": 1.2,
+     "id": "fl"
+    },
+    {
+     "type": "highlight",
+     "of": "fl",
+     "at": 14,
+     "delay": 1.6
+    },
+    {
+     "type": "stick",
+     "pose": "cheer",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 13
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "quick: what's",
+  "big": "8% of 25?",
+  "sub": "flip it",
+  "date": "the % flip trick",
+  "big_color": "red",
+  "big_size": 150
+ },
+ "sources": [
+  {
+   "claim": "x% of y = x·y/100 = y% of x. Python check: 8%·25=2, 4%·75=3, 16%·50=8, 12%·200=24",
+   "url": "https://www.merriam-webster.com/dictionary/percent"
+  }
+ ],
+ "post": {
+  "post_at": "POSTAT",
+  "instagram_caption": "Quick: what's 8% of 25? Most people freeze. Flip it. 🤯\n\nx% of y is always the same as y% of x, because both are just the two numbers multiplied and divided by 100.\n8% of 25 = 25% of 8 = 2\n4% of 75 = 75% of 4 = 3\n16% of 50 = 50% of 16 = 8\n12% of 200 = 200% of 12 = 24\n\nHandy for tips, discounts and interest rates. Which one surprised you?\n\nEducation only. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#mathtricks #percentages #mentalmath #moneytips #therealnumber",
+  "youtube_title": "What's 8% of 25? The Percent Flip Trick",
+  "youtube_description": "x% of y is always the same as y% of x: 8% of 25 = 25% of 8 = 2, 4% of 75 = 3, 16% of 50 = 8, 12% of 200 = 24. Both sides are the same two numbers multiplied and divided by 100. Handy for tips, discounts and interest rates. Education only, not financial advice. AI narration.\n\nPercent, definition: https://www.merriam-webster.com/dictionary/percent\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#mathtricks #percentages #mentalmath",
+  "youtube_tags": [
+   "percentage trick",
+   "mental math",
+   "math tricks",
+   "percentages",
+   "the real number"
+  ]
+ }
+}
