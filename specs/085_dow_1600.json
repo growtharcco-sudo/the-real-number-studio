@@ -1,0 +1,368 @@
+{
+ "id": "085_dow_1600",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Money News",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "caption_keywords": [
+  "Dow",
+  "Fed",
+  "hike",
+  "inflation",
+  "data-center",
+  "trillion",
+  "Nasdaq"
+ ],
+ "phrases": [
+  {
+   "say": "Nearly sixteen hundred points. That's how far the Dow fell on Thursday.",
+   "cap": "Nearly 1,600 points. That's how far the Dow fell on Thursday.",
+   "pause": 0.4
+  },
+  {
+   "say": "That's about three point one percent. The S and P five hundred fell two point nine percent. The Nasdaq, three.",
+   "cap": "That's about 3.1%. The S&P 500 fell 2.9%. The Nasdaq, 3%.",
+   "pause": 0.3
+  },
+  {
+   "say": "So what happened? Three hits in two days.",
+   "cap": "So what happened? Three hits in two days.",
+   "pause": 0.3
+  },
+  {
+   "say": "One. On Wednesday, the Fed raised rates again, to four to four and a quarter percent. And its officials see at least two more hikes next year.",
+   "cap": "One. On Wednesday, the Fed raised rates again, to 4% to 4.25%. And its officials see at least two more hikes next year.",
+   "pause": 0.3
+  },
+  {
+   "say": "Two. Thursday's inflation report: prices still up three point seven percent in a year.",
+   "cap": "Two. Thursday's inflation report: prices still up 3.7% in a year.",
+   "pause": 0.3
+  },
+  {
+   "say": "Three. An A I data-center builder, Nscale, reportedly paused work over financing. A I stocks sank.",
+   "cap": "Three. An AI data-center builder, Nscale, reportedly paused work over financing. AI stocks sank.",
+   "pause": 0.3
+  },
+  {
+   "say": "Wait for the total.",
+   "cap": "Wait for the total.",
+   "pause": 0.3
+  },
+  {
+   "say": "The S and P five hundred lost more than a trillion dollars of value. In one day.",
+   "cap": "The S&P 500 lost more than $1 trillion of value. In one day.",
+   "pause": 0.35
+  },
+  {
+   "say": "The real number isn't sixteen hundred points. It's a trillion dollars, in a day. Follow for more.",
+   "cap": "The real number isn't 1,600 points. It's $1 trillion, in a day. Follow for more.",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "-1,595",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "Dow points, in one day",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "Money News · Dec 10, 2026 (prelim close)",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "Thursday's close:",
+     "y": 360,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "Dow: -3.1%",
+     "y": 465,
+     "at": 1,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "S&P 500: -2.9%",
+     "y": 565,
+     "at": 2,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "Nasdaq: -3.0%",
+     "y": 665,
+     "at": 2,
+     "size": 58,
+     "id": "f1"
+    },
+    {
+     "type": "highlight",
+     "of": "f1",
+     "at": 2,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "els": [
+    {
+     "type": "text",
+     "text": "three hits:",
+     "y": 360,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "1. Fed hike: 4% to 4.25%",
+     "y": 465,
+     "at": 3,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "2. prices still +3.7% a year",
+     "y": 565,
+     "at": 4,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "3. AI data-center money worries",
+     "y": 665,
+     "at": 5,
+     "size": 58,
+     "id": "f3"
+    },
+    {
+     "type": "highlight",
+     "of": "f3",
+     "at": 5,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "els": [
+    {
+     "type": "text",
+     "text": "S&P 500 value lost:",
+     "y": 370,
+     "at": 6,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 1,
+     "prefix": "$",
+     "suffix": "T+",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 6,
+     "id": "n6"
+    },
+    {
+     "type": "underline",
+     "of": "n6",
+     "color": "red",
+     "at": 6,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "more than $1 trillion, in one day",
+     "y": 760,
+     "at": 7,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "Dec 10, 2026 preliminary close:",
+      "Reuters. Fed: Reuters, 24/7 Wall St.",
+      "CPI: BLS. $1T+: Yahoo Finance.",
+      "Not financial advice."
+     ],
+     "y": 350,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 8,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 8,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 8,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 8
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "The Dow, Thursday Dec 10:",
+  "big": "-3.1%",
+  "sub": "nearly 1,600 points in a day",
+  "date": "Money News",
+  "big_color": "red",
+  "big_size": 220
+ },
+ "sources": [
+  {
+   "claim": "Reuters, 'US STOCKS-Wall St tumbles as AI fears jolt tech, more rate hikes seen' (via Devdiscourse), Dec 10, 2026: main indexes 'closed sharply lower on Thursday'; preliminary data: Dow -1,594.96 (-3.14%) to 49,140.21; S&P 500 -209.34 (-2.88%) to 7,048.73; Nasdaq -729.58 (-3.03%) to 23,333.80. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.devdiscourse.com/article/international/4019684-us-stocks-wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen"
+  },
+  {
+   "claim": "Yahoo Finance (UPI story page, ticker strip labelled 'U.S. markets closed'), Dec 10, 2026: Dow 49,148.59 -1,586.58 (-3.13%); S&P 500 7,046.57 -211.50 (-2.91%); Nasdaq 23,334.34 -729.04 (-3.03%); S&P 500 'shed more than $1 trillion' in market value. Fetched Dec 11, 2026 IST.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html"
+  },
+  {
+   "claim": "Reuters via Yahoo Finance, 'Fed unanimously raises rates', Dec 9, 2026: quarter-point hike 'to the 4.00%-4.25% range'; projections show 'at least another half of a percentage point in 2027'. 24/7 Wall St., Dec 10, 2026: 12-0 vote; 'the second hike of 2026' after September. Fetched Dec 11, 2026 IST.",
+   "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+  },
+  {
+   "claim": "24/7 Wall St., '8 Fed Officials Now See 3 More Rate Hikes in 2027', Dec 10, 2026: 17 of 18 officials expect at least two more hikes in 2027. Fetched Dec 11, 2026 IST.",
+   "url": "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows"
+  },
+  {
+   "claim": "BLS, CPI November 2026 (released Dec 10, 2026): 'Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment'. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.bls.gov/news.release/pdf/cpi.pdf"
+  },
+  {
+   "claim": "Yahoo Finance live blog and Motley Fool, Dec 10, 2026: Nscale began a 'managed ramp-down' / paused construction at an AI data center project 'to address project financing'; Nvidia and data-center-linked stocks fell. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+  },
+  {
+   "claim": "Python, Dec 11, 2026 IST: Dow prior close 50,735.17 (Zacks, Dec 9) - 49,140.21 = 1,594.96 points = 3.14%; S&P 500 209.34 / 7,258.07 = 2.88%; Nasdaq 729.58 / 24,063.38 = 3.03%.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-11T18:30:00+05:30",
+  "instagram_caption": "The Dow fell nearly 1,600 points on Thursday, about 3.1%.\n\nOn Dec 10, 2026 the Dow closed down about 1,595 points (3.1%), the S&P 500 fell 2.9% and the Nasdaq 3.0% (Reuters, preliminary close). Three things hit in two days: on Wednesday the Fed raised rates a quarter point to 4% to 4.25%, with officials projecting at least two more hikes in 2027; Thursday's report showed US prices up 3.7% in a year; and AI data-center builder Nscale reportedly paused a project over financing, dragging AI stocks. The S&P 500 shed more than $1 trillion in value in a day.\n\nWhich of the three hits do you think mattered most?\n\nSource: Reuters, Yahoo Finance, BLS, 24/7 Wall St. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#stockmarket #dowjones #moneynews #federalreserve #therealnumber",
+  "youtube_title": "Dow Falls Nearly 1,600 Points: The 3 Hits Behind It",
+  "youtube_description": "On Thursday Dec 10, 2026 the Dow fell about 1,595 points (3.1%), the S&P 500 2.9% and the Nasdaq 3.0%, per Reuters preliminary closing data. On Dec 9 the Fed raised rates a quarter point to 4% to 4.25%, its second hike of 2026, with officials projecting at least two more hikes in 2027. The November CPI report showed prices up 3.7% over 12 months, and AI data-center builder Nscale reportedly paused a project over financing. The S&P 500 shed more than $1 trillion in value in a day. Education only, not financial advice. AI narration.\n\nSources: Reuters via Devdiscourse https://www.devdiscourse.com/article/international/4019684-us-stocks-wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen · Yahoo Finance https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html · Reuters on the Fed https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html · 24/7 Wall St. https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows · BLS https://www.bls.gov/news.release/pdf/cpi.pdf\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#stockmarket #dowjones #federalreserve",
+  "youtube_tags": [
+   "Dow Jones",
+   "stock market",
+   "Federal Reserve",
+   "inflation",
+   "the real number"
+  ]
+ }
+}
