@@ -1,0 +1,349 @@
+{
+ "id": "084_bitcoin_left",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Crypto Clearly",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "caption_keywords": [
+  "Bitcoin",
+  "mined",
+  "halves",
+  "reward",
+  "block",
+  "last"
+ ],
+ "phrases": [
+  {
+   "say": "Only twenty-one million Bitcoin will ever exist. So how many are left to mine?",
+   "cap": "Only 21 million Bitcoin will ever exist. So how many are left to mine?",
+   "pause": 0.4
+  },
+  {
+   "say": "As of December tenth, about twenty point one two million are already out there.",
+   "cap": "As of December 10, about 20.12 million are already out there.",
+   "pause": 0.3
+  },
+  {
+   "say": "That's ninety-five point eight percent. Gone.",
+   "cap": "That's 95.8%. Gone.",
+   "pause": 0.3
+  },
+  {
+   "say": "And the rest drips out slower and slower. Every four years or so, the reward per block halves.",
+   "cap": "And the rest drips out slower and slower. Every 4 years or so, the reward per block halves.",
+   "pause": 0.3
+  },
+  {
+   "say": "Wait for it. The very last Bitcoin is expected around the year twenty-one forty.",
+   "cap": "Wait for it. The very last Bitcoin is expected around the year 2140.",
+   "pause": 0.3
+  },
+  {
+   "say": "A hundred and fourteen years for the last four percent.",
+   "cap": "114 years for the last 4%.",
+   "pause": 0.35
+  },
+  {
+   "say": "The real number isn't twenty-one million. It's the last four percent, taking a century. Follow for more.",
+   "cap": "The real number isn't 21 million. It's the last 4%, taking a century. Follow for more.",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "until": 1,
+   "els": [
+    {
+     "type": "text",
+     "text": "21M",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "blue",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "Bitcoin, ever. How many left?",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "Crypto Clearly",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "already mined:",
+     "y": 370,
+     "at": 1,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 95.8,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 1,
+     "id": "n1"
+    },
+    {
+     "type": "underline",
+     "of": "n1",
+     "color": "blue",
+     "at": 1,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "20.12M of 21M, CoinGecko",
+     "y": 760,
+     "at": 2,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "until": 4,
+   "els": [
+    {
+     "type": "text",
+     "text": "reward per block:",
+     "y": 360,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "2009: 50 BTC",
+     "y": 465,
+     "at": 3,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "since April 2024: 3.125 BTC",
+     "y": 565,
+     "at": 3,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "about 450 new BTC a day",
+     "y": 665,
+     "at": 3,
+     "size": 58,
+     "id": "f3"
+    },
+    {
+     "type": "highlight",
+     "of": "f3",
+     "at": 3,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "els": [
+    {
+     "type": "text",
+     "text": "the last 4% takes about:",
+     "y": 370,
+     "at": 4,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 114,
+     "prefix": "",
+     "suffix": " yrs",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 4,
+     "id": "n4"
+    },
+    {
+     "type": "underline",
+     "of": "n4",
+     "color": "red",
+     "at": 4,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "last Bitcoin: around 2140",
+     "y": 760,
+     "at": 5,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "20,123,081 BTC mined (CoinGecko,",
+      "Dec 10, 2026). Halving and 2140:",
+      "CoinGecko, Trezor, The Block.",
+      "Not financial advice."
+     ],
+     "y": 350,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 6,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 6,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 6,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 6
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "Bitcoin already mined, Dec 2026:",
+  "big": "95.8%",
+  "sub": "the last 4% takes until ~2140",
+  "date": "Crypto Clearly",
+  "big_color": "blue",
+  "big_size": 200
+ },
+ "sources": [
+  {
+   "claim": "CoinGecko market data (API via CoinGecko MCP), fetched Dec 11, 2026 IST (Dec 10 UTC): Bitcoin circulating supply 20,123,081.25, max supply 21,000,000, price $47,470.",
+   "url": "https://www.coingecko.com/en/coins/bitcoin"
+  },
+  {
+   "claim": "CoinGecko, Bitcoin Halving: 'only 21 million bitcoins will ever exist'; halving every 210,000 blocks or 4 years; initial 50 bitcoins per block; April 20, 2024 at block 840,000 reward cut from 6.25 to 3.125; 'the last bitcoin is expected to be mined in the year 2140'. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.coingecko.com/en/coins/bitcoin/bitcoin-halving"
+  },
+  {
+   "claim": "Trezor, Bitcoin halving: supply capped at 21,000,000; 2009 genesis reward 50; April 20, 2024 halving to 3.125 BTC; all 21 million mined at block 6,930,000, 'estimated to be sometime in the year 2140'. Fetched Dec 11, 2026 IST.",
+   "url": "https://trezor.io/learn/supported-assets/bitcoin/bitcoin-halving-how-block-rewards-decrease-over-time"
+  },
+  {
+   "claim": "The Block, Apr 19, 2024: fourth halving at block 840,000, subsidy to 3.125 BTC; 'the last bitcoin is expected to be mined around the year 2140'. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.theblock.co/post/289875/bitcoin-ushers-in-fourth-halving-as-miners-block-subsidy-reward-drops-to-3-125-btc"
+  },
+  {
+   "claim": "Python, Dec 11, 2026 IST: 20,123,081.25 / 21,000,000 = 95.82% mined; 876,918.75 BTC (4.18%) left; 144 blocks a day (10-minute target) x 3.125 = about 450 BTC a day; 2140 - 2026 = 114 years.",
+   "url": "https://www.coingecko.com/en/coins/bitcoin"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-11T08:00:00+05:30",
+  "instagram_caption": "95.8% of all the Bitcoin that will ever exist is already mined.\n\nBitcoin is capped at 21 million coins. As of Dec 10, 2026, about 20.12 million are in circulation (CoinGecko). The block reward halves about every 4 years: 50 BTC per block in 2009, 3.125 BTC since April 2024, or about 450 new coins a day. The last of the remaining 4% is expected around 2140, about 114 years from now. Crypto products are unregulated and can be highly risky.\n\nDid you know the last 4% would take that long?\n\nSource: CoinGecko, Trezor, The Block. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#bitcoin #cryptoclearly #bitcoinhalving #crypto #therealnumber",
+  "youtube_title": "95.8% of All Bitcoin Is Already Mined",
+  "youtube_description": "Bitcoin is capped at 21 million coins. As of Dec 10, 2026, about 20.12 million (95.8%) are in circulation, per CoinGecko. The block reward halves about every 210,000 blocks, roughly every 4 years: 50 BTC in 2009, 3.125 BTC since the April 20, 2024 halving, or about 450 new coins a day. The last bitcoin is expected to be mined around 2140, about 114 years from now. Crypto products are unregulated and can be highly risky. Education only, not financial advice. AI narration.\n\nSources: CoinGecko https://www.coingecko.com/en/coins/bitcoin/bitcoin-halving · Trezor https://trezor.io/learn/supported-assets/bitcoin/bitcoin-halving-how-block-rewards-decrease-over-time · The Block https://www.theblock.co/post/289875/bitcoin-ushers-in-fourth-halving-as-miners-block-subsidy-reward-drops-to-3-125-btc\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#bitcoin #crypto #bitcoinhalving",
+  "youtube_tags": [
+   "Bitcoin",
+   "Bitcoin halving",
+   "21 million bitcoin",
+   "crypto",
+   "the real number"
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "084_bitcoin_left",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "Crypto Clearly",
+ "speed": 1.1,
+ "keywords": [
+  "Bitcoin",
+  "mined",
+  "halves",
+  "reward",
+  "block",
+  "last"
+ ],
+ "beats": [
+  {
+   "say": "Only twenty-one million Bitcoin will ever exist. So how many are left to mine?",
+   "cap": "Only 21 million Bitcoin will ever exist. So how many are left to mine?",
+   "pause": 0.4,
+   "show": {
+    "kind": "hook",
+    "big": "21M",
+    "sub": "Bitcoin, ever. How many left?",
+    "date": "Crypto Clearly",
+    "color": "blue",
+    "pose": "think"
+   }
+  },
+  {
+   "say": "As of December tenth, about twenty point one two million are already out there.",
+   "cap": "As of December 10, about 20.12 million are already out there.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "already mined:",
+    "value": 95.8,
+    "decimals": 1,
+    "suffix": "%",
+    "note": "20.12M of 21M, CoinGecko",
+    "color": "blue",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "That's ninety-five point eight percent. Gone.",
+   "cap": "That's 95.8%. Gone.",
+   "pause": 0.3
+  },
+  {
+   "say": "And the rest drips out slower and slower. Every four years or so, the reward per block halves.",
+   "cap": "And the rest drips out slower and slower. Every 4 years or so, the reward per block halves.",
+   "pause": 0.3,
+   "show": {
+    "kind": "facts",
+    "label": "reward per block:",
+    "lines": [
+     "2009: 50 BTC",
+     "since April 2024: 3.125 BTC",
+     "about 450 new BTC a day"
+    ],
+    "pose": "point"
+   }
+  },
+  {
+   "say": "Wait for it. The very last Bitcoin is expected around the year twenty-one forty.",
+   "cap": "Wait for it. The very last Bitcoin is expected around the year 2140.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "the last 4% takes about:",
+    "value": 114,
+    "note": "last Bitcoin: around 2140",
+    "color": "red",
+    "pose": "shocked",
+    "suffix": " yrs"
+   }
+  },
+  {
+   "say": "A hundred and fourteen years for the last four percent.",
+   "cap": "114 years for the last 4%.",
+   "pause": 0.35
+  },
+  {
+   "say": "The real number isn't twenty-one million. It's the last four percent, taking a century. Follow for more.",
+   "cap": "The real number isn't 21 million. It's the last 4%, taking a century. Follow for more.",
+   "pause": 0.5,
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "20,123,081 BTC mined (CoinGecko,",
+     "Dec 10, 2026). Halving and 2140:",
+     "CoinGecko, Trezor, The Block.",
+     "Not financial advice."
+    ],
+    "pose": "point"
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "Bitcoin already mined, Dec 2026:",
+  "big": "95.8%",
+  "sub": "the last 4% takes until ~2140",
+  "date": "Crypto Clearly",
+  "big_color": "blue",
+  "big_size": 200
+ },
+ "sources": [
+  {
+   "claim": "CoinGecko market data (API via CoinGecko MCP), fetched Dec 11, 2026 IST (Dec 10 UTC): Bitcoin circulating supply 20,123,081.25, max supply 21,000,000, price $47,470.",
+   "url": "https://www.coingecko.com/en/coins/bitcoin"
+  },
+  {
+   "claim": "CoinGecko, Bitcoin Halving: 'only 21 million bitcoins will ever exist'; halving every 210,000 blocks or 4 years; initial 50 bitcoins per block; April 20, 2024 at block 840,000 reward cut from 6.25 to 3.125; 'the last bitcoin is expected to be mined in the year 2140'. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.coingecko.com/en/coins/bitcoin/bitcoin-halving"
+  },
+  {
+   "claim": "Trezor, Bitcoin halving: supply capped at 21,000,000; 2009 genesis reward 50; April 20, 2024 halving to 3.125 BTC; all 21 million mined at block 6,930,000, 'estimated to be sometime in the year 2140'. Fetched Dec 11, 2026 IST.",
+   "url": "https://trezor.io/learn/supported-assets/bitcoin/bitcoin-halving-how-block-rewards-decrease-over-time"
+  },
+  {
+   "claim": "The Block, Apr 19, 2024: fourth halving at block 840,000, subsidy to 3.125 BTC; 'the last bitcoin is expected to be mined around the year 2140'. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.theblock.co/post/289875/bitcoin-ushers-in-fourth-halving-as-miners-block-subsidy-reward-drops-to-3-125-btc"
+  },
+  {
+   "claim": "Python, Dec 11, 2026 IST: 20,123,081.25 / 21,000,000 = 95.82% mined; 876,918.75 BTC (4.18%) left; 144 blocks a day (10-minute target) x 3.125 = about 450 BTC a day; 2140 - 2026 = 114 years.",
+   "url": "https://www.coingecko.com/en/coins/bitcoin"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-11T08:00:00+05:30",
+  "instagram_caption": "95.8% of all the Bitcoin that will ever exist is already mined.\n\nBitcoin is capped at 21 million coins. As of Dec 10, 2026, about 20.12 million are in circulation (CoinGecko). The block reward halves about every 4 years: 50 BTC per block in 2009, 3.125 BTC since April 2024, or about 450 new coins a day. The last of the remaining 4% is expected around 2140, about 114 years from now. Crypto products are unregulated and can be highly risky.\n\nDid you know the last 4% would take that long?\n\nSource: CoinGecko, Trezor, The Block. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#bitcoin #cryptoclearly #bitcoinhalving #crypto #therealnumber",
+  "youtube_title": "95.8% of All Bitcoin Is Already Mined",
+  "youtube_description": "Bitcoin is capped at 21 million coins. As of Dec 10, 2026, about 20.12 million (95.8%) are in circulation, per CoinGecko. The block reward halves about every 210,000 blocks, roughly every 4 years: 50 BTC in 2009, 3.125 BTC since the April 20, 2024 halving, or about 450 new coins a day. The last bitcoin is expected to be mined around 2140, about 114 years from now. Crypto products are unregulated and can be highly risky. Education only, not financial advice. AI narration.\n\nSources: CoinGecko https://www.coingecko.com/en/coins/bitcoin/bitcoin-halving · Trezor https://trezor.io/learn/supported-assets/bitcoin/bitcoin-halving-how-block-rewards-decrease-over-time · The Block https://www.theblock.co/post/289875/bitcoin-ushers-in-fourth-halving-as-miners-block-subsidy-reward-drops-to-3-125-btc\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#bitcoin #crypto #bitcoinhalving",
+  "youtube_tags": [
+   "Bitcoin",
+   "Bitcoin halving",
+   "21 million bitcoin",
+   "crypto",
+   "the real number"
+  ]
+ }
+}
