@@ -1,0 +1,442 @@
+{
+ "id": "087_mcdonalds_landlord",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "How They Really Make Money",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "caption_keywords": [
+  "McDonald's",
+  "franchisees",
+  "rent",
+  "royalties",
+  "margin",
+  "landlord",
+  "burgers"
+ ],
+ "phrases": [
+  {
+   "say": "Is McDonald's really a burger company? Follow the money.",
+   "cap": "Is McDonald's really a burger company? Follow the money.",
+   "pause": 0.4
+  },
+  {
+   "say": "In 2025, McDonald's brought in twenty-six point nine billion dollars of revenue.",
+   "cap": "In 2025, McDonald's brought in $26.9 billion of revenue.",
+   "pause": 0.3
+  },
+  {
+   "say": "But of its forty-five thousand three hundred fifty-six restaurants, about ninety-five percent are run by franchisees.",
+   "cap": "But of its 45,356 restaurants, about 95% are run by franchisees.",
+   "pause": 0.3
+  },
+  {
+   "say": "They pay McDonald's rent and royalties. And McDonald's usually owns or leases the land and the building.",
+   "cap": "They pay McDonald's rent and royalties. And McDonald's usually owns or leases the land and the building.",
+   "pause": 0.3
+  },
+  {
+   "say": "A landlord? Check the margins.",
+   "cap": "A landlord? Check the margins.",
+   "pause": 0.3
+  },
+  {
+   "say": "Its own restaurants sold nine point seven billion. After food, staff and rent, it kept about fifteen cents per dollar.",
+   "cap": "Its own restaurants sold $9.7 billion. After food, staff and rent, it kept about 15 cents per dollar.",
+   "pause": 0.3
+  },
+  {
+   "say": "From franchisees, it collected sixteen point five billion. And kept about eighty-four cents of every dollar.",
+   "cap": "From franchisees, it collected $16.5 billion. And kept about 84 cents of every dollar.",
+   "pause": 0.3
+  },
+  {
+   "say": "For rent?!",
+   "cap": "For rent?!",
+   "pause": 0.3
+  },
+  {
+   "say": "That's thirteen point nine billion dollars, about ninety-one percent of all its restaurant margin.",
+   "cap": "That's $13.9 billion, about 91% of all its restaurant margin.",
+   "pause": 0.3
+  },
+  {
+   "say": "The real number isn't the burger. It's eighty-four cents of every franchise dollar. Follow for more.",
+   "cap": "The real number isn't the burger. It's 84 cents of every franchise dollar. Follow for more.",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "until": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "$26.9B",
+     "y": 400,
+     "at": -1,
+     "font": "head",
+     "size": 210,
+     "color": "red",
+     "mode": "fade",
+     "id": "hero"
+    },
+    {
+     "type": "text",
+     "text": "revenue. From burgers?",
+     "y": 660,
+     "at": -1,
+     "font": "hand",
+     "size": 78,
+     "color": "blue",
+     "rot": -1.5,
+     "mode": "fade"
+    },
+    {
+     "type": "text",
+     "text": "How They Really Make Money · 2025",
+     "y": 770,
+     "at": -1,
+     "font": "hand",
+     "size": 54,
+     "color": "grey",
+     "mode": "fade"
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "until": 3,
+   "els": [
+    {
+     "type": "text",
+     "text": "restaurants run by franchisees:",
+     "y": 370,
+     "at": 2,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 95,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "blue",
+     "at": 2,
+     "id": "n2"
+    },
+    {
+     "type": "underline",
+     "of": "n2",
+     "color": "blue",
+     "at": 2,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "about, of 45,356 (end of 2025)",
+     "y": 760,
+     "at": 2,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "els": [
+    {
+     "type": "text",
+     "text": "what franchisees pay:",
+     "y": 360,
+     "at": 3,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "rent",
+     "y": 465,
+     "at": 3,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "royalties, a % of sales",
+     "y": 565,
+     "at": 4,
+     "size": 58
+    },
+    {
+     "type": "text",
+     "text": "McDonald's controls the land",
+     "y": 665,
+     "at": 4,
+     "size": 58,
+     "id": "f3"
+    },
+    {
+     "type": "highlight",
+     "of": "f3",
+     "at": 4,
+     "delay": 0.4
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "els": [
+    {
+     "type": "text",
+     "text": "kept from each $1 (2025):",
+     "y": 350,
+     "at": 5,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "selling food itself",
+     "y": 445,
+     "at": 5,
+     "size": 46,
+     "color": "grey",
+     "x": 135
+    },
+    {
+     "type": "bar",
+     "x": 135,
+     "y": 505,
+     "w": 108,
+     "color": "grey",
+     "at": 5,
+     "delay": 0.2
+    },
+    {
+     "type": "text",
+     "text": "15¢",
+     "y": 550,
+     "at": 5,
+     "font": "head",
+     "size": 64,
+     "x": 135
+    },
+    {
+     "type": "text",
+     "text": "rent + royalties",
+     "y": 645,
+     "at": 6,
+     "size": 46,
+     "color": "grey",
+     "x": 135
+    },
+    {
+     "type": "bar",
+     "x": 135,
+     "y": 705,
+     "w": 609,
+     "color": "red",
+     "at": 6,
+     "delay": 0.2
+    },
+    {
+     "type": "text",
+     "text": "84¢",
+     "y": 750,
+     "at": 6,
+     "font": "head",
+     "size": 64,
+     "color": "red",
+     "x": 135,
+     "id": "c5"
+    },
+    {
+     "type": "highlight",
+     "of": "c5",
+     "at": 6,
+     "delay": 0.8
+    },
+    {
+     "type": "stick",
+     "pose": "think",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "until": 9,
+   "els": [
+    {
+     "type": "text",
+     "text": "share of restaurant margin:",
+     "y": 370,
+     "at": 8,
+     "font": "hand",
+     "size": 74,
+     "color": "blue"
+    },
+    {
+     "type": "count",
+     "value": 91,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0,
+     "y": 470,
+     "size": 200,
+     "color": "red",
+     "at": 8,
+     "id": "n8"
+    },
+    {
+     "type": "underline",
+     "of": "n8",
+     "color": "red",
+     "at": 8,
+     "delay": 1.0
+    },
+    {
+     "type": "text",
+     "text": "from franchisees, $13.9B",
+     "y": 760,
+     "at": 8,
+     "font": "hand",
+     "size": 66,
+     "color": "grey"
+    },
+    {
+     "type": "stick",
+     "pose": "shocked",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 8
+    }
+   ]
+  },
+  {
+   "until": "end",
+   "els": [
+    {
+     "type": "card",
+     "label": "note:",
+     "lines": [
+      "McDonald's FY2025 results (Feb 11,",
+      "2026) and 2025 10-K. Margins =",
+      "revenue minus related costs.",
+      "Not financial advice."
+     ],
+     "y": 350,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "text": "follow for",
+     "y": 640,
+     "at": 9,
+     "font": "hand",
+     "size": 66,
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Real Number",
+     "y": 715,
+     "at": 9,
+     "font": "head",
+     "size": 84,
+     "delay": 0.18,
+     "mode": "fade",
+     "id": "rn"
+    },
+    {
+     "type": "highlight",
+     "of": "rn",
+     "at": 9,
+     "delay": 0.33
+    },
+    {
+     "type": "stick",
+     "pose": "point",
+     "x": 495,
+     "y": 1570,
+     "h": 520,
+     "presenter": true,
+     "at": 9
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "Kept per $1 franchisees pay:",
+  "big": "84¢",
+  "sub": "McDonald's · vs 15¢ selling food",
+  "date": "How They Really Make Money",
+  "big_color": "red",
+  "big_size": 220
+ },
+ "sources": [
+  {
+   "claim": "McDonald's, 'McDonald's Reports Fourth Quarter and Full Year 2025 Results' (Feb 11, 2026), condensed income statement, year ended Dec 31, 2025 ($M): total revenues 26,885; sales by Company-owned and operated restaurants 9,690; revenues from franchised restaurants 16,548; other revenues 647; Company-operated restaurant expenses 8,268 (food and paper, payroll and benefits, occupancy and other); franchised restaurants occupancy expenses 2,618. Fetched Dec 11, 2026 IST.",
+   "url": "https://mcdonalds.mediaroom.com/2026-02-11-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS"
+  },
+  {
+   "claim": "McDonald's 2025 Form 10-K: 'Of the 45,356 McDonald's restaurants at year-end 2025, approximately 95% were franchised'; under a conventional franchise 'the Company generally owns or secures a long-term lease on the land and building'; franchisees pay 'rent and royalties based upon a percent of sales'. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.lobbyregister.bundestag.de/media/6a/f9/769258/10-k-2025.pdf"
+  },
+  {
+   "claim": "Python, Dec 11, 2026 IST: franchised margin 16,548 - 2,618 = 13,930 (84.2% of franchised revenues); Company-operated margin 9,690 - 8,268 = 1,422 (14.7% of sales); 13,930 / (13,930 + 1,422) = 90.7% of restaurant margins; 10-K total restaurant margins 15,351 (rounding).",
+   "url": "https://mcdonalds.mediaroom.com/2026-02-11-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-12T22:00:00+05:30",
+  "instagram_caption": "McDonald's kept about 84 cents of every dollar franchisees paid it in 2025.\n\nMcDonald's had $26.9 billion of revenue in 2025. About 95% of its 45,356 restaurants are franchised, and franchisees pay rent and royalties, often on land and buildings McDonald's owns or leases. Its own restaurants sold $9.7 billion and kept about 15 cents per dollar after food, staff and occupancy costs. Franchise revenue was $16.5 billion, and about 84 cents of each dollar was left after McDonald's own property costs: $13.9 billion, about 91% of its restaurant margin.\n\nWould you call McDonald's a restaurant company or a landlord?\n\nSource: McDonald's FY2025 results and 2025 10-K. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#mcdonalds #franchise #businessmodel #howtheymakemoney #therealnumber",
+  "youtube_title": "McDonald's Keeps 84 Cents of Every Franchise Dollar",
+  "youtube_description": "McDonald's reported $26.9 billion of revenue for 2025 (results released Feb 11, 2026). About 95% of its 45,356 restaurants were franchised at year-end 2025, and franchisees pay rent and royalties, often on land and buildings McDonald's owns or leases. Company-operated restaurants sold $9.69 billion and kept $1.42 billion (about 15 cents per dollar) after restaurant expenses. Franchised revenues were $16.55 billion, and after $2.62 billion of occupancy costs McDonald's kept $13.93 billion (about 84 cents per dollar), about 91% of its total restaurant margin. Education only, not financial advice. AI narration.\n\nSources: McDonald's FY2025 results https://mcdonalds.mediaroom.com/2026-02-11-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS · McDonald's 2025 Form 10-K https://www.lobbyregister.bundestag.de/media/6a/f9/769258/10-k-2025.pdf\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#mcdonalds #franchise #businessmodel",
+  "youtube_tags": [
+   "McDonald's",
+   "franchise",
+   "business model",
+   "how McDonald's makes money",
+   "the real number"
+  ]
+ }
+}
