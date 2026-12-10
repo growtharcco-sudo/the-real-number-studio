@@ -1,0 +1,146 @@
+{
+ "id": "086_savings_vs_prices",
+ "style": "notebook",
+ "layout": "presenter",
+ "series": "The Real Cost",
+ "speed": 1.1,
+ "keywords": [
+  "savings",
+  "average",
+  "prices",
+  "inflation",
+  "short",
+  "buying"
+ ],
+ "beats": [
+  {
+   "say": "If your savings earn the average US rate, you're getting poorer. Quietly.",
+   "cap": "If your savings earn the average US rate, you're getting poorer. Quietly.",
+   "pause": 0.4,
+   "show": {
+    "kind": "hook",
+    "big": "0.39%",
+    "sub": "the average US savings rate",
+    "date": "The Real Cost · FDIC, Nov 2026",
+    "color": "red",
+    "pose": "point"
+   }
+  },
+  {
+   "say": "The FDIC's national savings rate for November: zero point three nine percent a year.",
+   "cap": "The FDIC's national savings rate for November: 0.39% a year.",
+   "pause": 0.3,
+   "show": {
+    "kind": "compare",
+    "label": "one year:",
+    "a": {
+     "label": "average savings rate",
+     "value": "0.39%",
+     "frac": 0.11,
+     "color": "grey"
+    },
+    "b": {
+     "label": "prices (CPI, Nov 2026)",
+     "value": "+3.7%",
+     "frac": 1.0,
+     "color": "red"
+    },
+    "color": "red",
+    "pose": "think"
+   }
+  },
+  {
+   "say": "Prices? Up three point seven percent in a year, in Thursday's inflation report.",
+   "cap": "Prices? Up 3.7% in a year, in Thursday's inflation report.",
+   "pause": 0.3
+  },
+  {
+   "say": "Ouch.",
+   "cap": "Ouch.",
+   "pause": 0.3
+  },
+  {
+   "say": "Say you park ten thousand dollars there for a year. You earn thirty-nine dollars.",
+   "cap": "Say you park $10,000 there for a year. You earn $39.",
+   "pause": 0.3,
+   "show": {
+    "kind": "facts",
+    "label": "$10,000, one year:",
+    "lines": [
+     "you now have: $10,039",
+     "same stuff now costs: $10,370"
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "But the same stuff now costs ten thousand three hundred seventy.",
+   "cap": "But the same stuff now costs $10,370.",
+   "pause": 0.3
+  },
+  {
+   "say": "So you're short by three hundred thirty-one dollars.",
+   "cap": "So you're short by $331.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "label": "buying power lost:",
+    "value": 331,
+    "prefix": "$",
+    "note": "hypothetical, if rates hold",
+    "color": "red",
+    "pose": "shocked"
+   }
+  },
+  {
+   "say": "The real number isn't plus thirty-nine. It's minus three thirty-one. Follow for more.",
+   "cap": "The real number isn't +$39. It's -$331. Follow for more.",
+   "pause": 0.5,
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "FDIC national savings rate 0.39%",
+     "(Nov 2026); CPI-U +3.7% (BLS, Nov",
+     "2026). Rates vary by bank.",
+     "Not financial advice."
+    ],
+    "pose": "point"
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "$10k in savings, 1 year:",
+  "big": "-$331",
+  "sub": "buying power at the avg rate",
+  "date": "The Real Cost",
+  "big_color": "red",
+  "big_size": 200
+ },
+ "sources": [
+  {
+   "claim": "FDIC National Rate: Savings via FRED series SNDR (source FDIC National Rates and Rate Caps): Nov 2026 = 0.39% (Oct 0.38%, Sep 0.37%); FRED page updated Nov 16, 2026. Fetched Dec 11, 2026 IST.",
+   "url": "https://fred.stlouisfed.org/series/SNDR"
+  },
+  {
+   "claim": "BLS, Consumer Price Index, November 2026 (released Thu Dec 10, 2026): 'Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment'; -0.1% seasonally adjusted in November. Fetched Dec 11, 2026 IST.",
+   "url": "https://www.bls.gov/news.release/pdf/cpi.pdf"
+  },
+  {
+   "claim": "Python, Dec 11, 2026 IST (hypothetical, rate and inflation held for one year): $10,000 x 0.39% = $39 interest, balance $10,039; $10,000 x 1.037 = $10,370 for the same basket; shortfall $10,370 - $10,039 = $331.",
+   "url": "https://fred.stlouisfed.org/series/SNDR"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-12T08:00:00+05:30",
+  "instagram_caption": "At the average US savings rate, $10,000 lost about $331 of buying power in a year.\n\nThe FDIC's national savings rate for November 2026 was 0.39% a year. US consumer prices rose 3.7% in the 12 months to November (BLS, released Dec 10, 2026). Hypothetical maths: $10,000 earns $39 in a year, but the same basket of stuff costs $10,370. That's $331 short. The national rate is an average; rates vary a lot by bank and account, and both numbers change over time.\n\nDo you know what rate your savings actually earn?\n\nSource: FDIC (via FRED), BLS. Not financial advice.\nFollow @the_real.number for the real number behind your money.\n\n#savings #inflation #therealcost #personalfinance #therealnumber",
+  "youtube_title": "Your Savings Earn 0.39%. Prices Rose 3.7%.",
+  "youtube_description": "The FDIC's national savings rate was 0.39% a year in November 2026, while US consumer prices rose 3.7% over the 12 months to November (BLS CPI release, Dec 10, 2026). In hypothetical maths, $10,000 earns $39 in a year, but the same basket costs $10,370, leaving you $331 short in buying power. The national rate is an average and rates vary by bank and account. Education only, not financial advice. AI narration.\n\nSources: FDIC national savings rate via FRED https://fred.stlouisfed.org/series/SNDR · BLS CPI November 2026 https://www.bls.gov/news.release/pdf/cpi.pdf\n\nSubscribe to @Thereal.number for the real number behind your money.\n\n#savings #inflation #personalfinance",
+  "youtube_tags": [
+   "savings account",
+   "inflation",
+   "CPI",
+   "personal finance",
+   "the real number"
+  ]
+ }
+}
