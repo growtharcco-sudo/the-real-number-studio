@@ -47,3 +47,4 @@ India Edition: at most 1 in 7 posts.
 | Crypto Clearly | 95.8% of all Bitcoin already mined; last ~2140 | 20,123,081 of 21M (CoinGecko, Dec 10, 2026) | queued 084_bitcoin_left (2026-12-11 08:00 IST) |
 | The Real Cost | Average savings 0.39% vs prices +3.7%: $10k is $331 short | FDIC national rate Nov 2026 (FRED SNDR); BLS CPI Nov 2026 | queued 086_savings_vs_prices (2026-12-12 08:00 IST) |
 | How They Really Make Money | McDonald's keeps 84 cents of every franchise dollar | $13.93B / $16.55B; 91% of restaurant margin (FY2025 results) | queued 087_mcdonalds_landlord (2026-12-12 22:00 IST) |
+| Visualized (3D) | US debt in $100 bills buries a 747 standing up | $40.86T (Treasury, Dec 18, 2026); 283 ft on a football field vs 231 ft 10 in | posted 088_debt_in_cash_3d (2026-12-23) |

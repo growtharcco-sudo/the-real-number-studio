@@ -1,0 +1,21 @@
+[
+{"id":"hook1","say":"America's debt, in cash, could bury a jumbo jet.","cap":"America's debt, in cash, could *BURY* a *JUMBO JET*"},
+{"id":"hook2","say":"Standing up!","cap":"*STANDING UP*","pause":0.12},
+{"id":"prove","say":"Don't believe me? Let's build it.","cap":"don't believe me? let's *BUILD IT*","pause":0.35},
+{"id":"b100","say":"One hundred dollars.","cap":"one *HUNDRED* dollars","pause":0.35},
+{"id":"b10k","say":"Ten thousand. Less than half an inch thick.","cap":"*TEN THOUSAND* less than half an inch thick","pause":0.3},
+{"id":"b1m","say":"One million. Fits in a backpack!","cap":"*ONE MILLION* fits in a *BACKPACK*","pause":0.3},
+{"id":"b100m","say":"A hundred million. One pallet. One metric ton.","cap":"a *HUNDRED MILLION* one pallet one *METRIC TON*","pause":0.35},
+{"id":"b1b","say":"A billion? Ten pallets.","cap":"a *BILLION?* ten pallets","pause":0.35},
+{"id":"spend","say":"Spend ten grand a day, and it lasts two hundred and seventy three years.","cap":"spend *$10K A DAY* and it lasts *273 YEARS*","pause":0.2},
+{"id":"t1","say":"Now. One trillion.","cap":"now... *ONE TRILLION*","pause":0.45,"speed":0.98},
+{"id":"t2","say":"A whole football field, buried almost seven feet deep.","cap":"a whole *FOOTBALL FIELD* buried almost *7 FEET* deep","pause":0.45},
+{"id":"bye","say":"Uh... bye.","cap":"uh... *BYE*","pause":0.15,"speed":0.95},
+{"id":"owe","say":"And America owes almost forty one of those.","cap":"and America owes almost *41* of those","pause":0.55},
+{"id":"up","say":"Same field. Two hundred and eighty feet of cash.","cap":"same field *280 FEET* of cash","pause":0.3},
+{"id":"jet","say":"There goes the jet.","cap":"there goes the *JET*","pause":0.45},
+{"id":"share","say":"Your share? A hundred and nineteen thousand dollars.","cap":"*YOUR SHARE?* *$119,000*","pause":0.5},
+{"id":"baby","say":"Every single American. Even the babies.","cap":"every single American even the *BABIES*","pause":0.25},
+{"id":"grew","say":"And since this video started, it grew by three more backpacks.","cap":"since this video started it grew by *3 MORE BACKPACKS*","pause":0.45},
+{"id":"who","say":"So, who's paying?","cap":"so... *WHO'S PAYING?*","pause":0.4}
+]
