@@ -59,15 +59,34 @@ def add(vid, video, cover):
     raise SystemExit("could not add video to media branch")
 
 
+def is_done(vid):
+    """True only when a Reel is live on BOTH Instagram and YouTube (or Samrit skipped it). Only then may its video go."""
+    import json
+    p = os.path.join(ROOT, "posted", vid)
+    if os.path.isdir(p + "__skipped"): return not os.path.exists(os.path.join(ROOT, "queue", vid, "post.json"))
+    if os.path.exists(os.path.join(ROOT, "queue", vid, "post.json")): return False
+    try: r = json.load(open(os.path.join(p, "result.json")))
+    except (OSError, ValueError): return False
+    return bool(r.get("ig_media_id") and r.get("yt_video_id"))
+
+
 def prune():
-    tmp = _checkout()
-    queued = set(os.listdir(os.path.join(ROOT, "queue"))) if os.path.isdir(os.path.join(ROOT, "queue")) else set()
-    for name in os.listdir(tmp):
-        if name.startswith(".") or name in queued or name.endswith(".html"): continue
-        shutil.rmtree(os.path.join(tmp, name), ignore_errors=True)
-    _publish(tmp)
+    """Delete posted videos from cloud storage. Never touches Instagram or YouTube."""
+    tmp = _checkout(); gone = [n for n in os.listdir(tmp) if os.path.isdir(os.path.join(tmp, n)) and not n.startswith((".", "_")) and is_done(n)]
+    for n in gone: shutil.rmtree(os.path.join(tmp, n))
+    if gone: _publish(tmp)
+    shutil.rmtree(tmp, ignore_errors=True); print("cloud storage: deleted", ", ".join(gone) or "nothing, already clean")
+
+
+def clean():
+    """Delete leftover local renders of posted Reels (git-ignored files only). The brief, spec and links stay."""
+    q = os.path.join(ROOT, "queue"); gone = []
+    for n in os.listdir(q) if os.path.isdir(q) else []:
+        if os.path.isdir(os.path.join(q, n)) and is_done(n): shutil.rmtree(os.path.join(q, n)); gone.append(n)
+    print("local storage: deleted", ", ".join(gone) or "nothing, already clean")
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "add": add(*sys.argv[2:5])
     elif sys.argv[1] == "prune": prune()
+    elif sys.argv[1] == "clean": clean(); prune()
