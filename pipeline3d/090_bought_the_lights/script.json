@@ -1,0 +1,14 @@
+[
+{"id":"hook","say":"Wall Street just bought the lights.","cap":"Wall Street just bought *THE LIGHTS*","speed":1.0},
+{"id":"price","say":"Thirty five billion dollars. For one power company.","cap":"*$35 BILLION* for one power company","pause":0.4,"speed":1.04},
+{"id":"aes","say":"It's called A E S. It keeps the power on for over a million customers in Indiana and Ohio.","cap":"it's called *AES* it keeps the power on for over *A MILLION* customers in Indiana and Ohio","pause":0.4},
+{"id":"who","say":"The buyers? BlackRock's infrastructure arm. Sweden's E Q T. California's pension fund. And Qatar.","cap":"the buyers? *BLACKROCK'S* infrastructure arm Sweden's *EQT* California's *PENSION FUND* and *QATAR*","pause":0.4},
+{"id":"fine","say":"Now read the fine print. They paid ten point seven billion for the shares.","cap":"now read the *FINE PRINT* they paid *$10.7 BILLION* for the shares","pause":0.4},
+{"id":"debt","say":"The other twenty four billion? That's debt. It comes with the company.","cap":"the other *$24 BILLION?* that's *DEBT* it comes with the company","pause":0.25},
+{"id":"why","say":"So why buy a boring old power company?","cap":"so why buy a *BORING* old power company?","pause":0.45},
+{"id":"ai","say":"Because of this. A.I.","cap":"because of *THIS* *AI*","pause":0.4,"speed":1.0},
+{"id":"gw","say":"Data centers have signed up for eight point two gigawatts of its power. That's almost four Hoover Dams.","cap":"data centers signed up for *8.2 GIGAWATTS* of its power that's almost *4 HOOVER DAMS*","pause":0.35},
+{"id":"plug","say":"A.I. doesn't run on magic. It runs on electricity. And they just bought the plug.","cap":"AI doesn't run on *MAGIC* it runs on *ELECTRICITY* and they just bought *THE PLUG*","pause":0.4},
+{"id":"bill","say":"They say your bill won't go up because of this deal.","cap":"they say your *BILL* won't go up because of this deal","pause":0.45},
+{"id":"end","say":"Do you believe them?","cap":"do you *BELIEVE THEM?*","pause":0.35,"speed":1.0}
+]
