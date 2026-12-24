@@ -49,3 +49,4 @@ India Edition: at most 1 in 7 posts.
 | How They Really Make Money | McDonald's keeps 84 cents of every franchise dollar | $13.93B / $16.55B; 91% of restaurant margin (FY2025 results) | queued 087_mcdonalds_landlord (2026-12-12 22:00 IST) |
 | Visualized (3D) | US debt in $100 bills buries a 747 standing up | $40.86T (Treasury, Dec 18, 2026); 283 ft on a football field vs 231 ft 10 in | posted 088_debt_in_cash_3d (2026-12-23) |
 | Private Equity (realistic) | Wall Street bought the lights: AES $35.1B buyout is an AI bet | $10.7B shares + $24.4B debt (AES release Dec 2, 2026); 8.2 GW data centers (POWER) | posted 090_bought_the_lights (2026-12-24) |
+| Private Equity (realistic) | Investors are buying your mom's favorite songs: Reservoir Media $1.2B take-private | 150,000+ copyrights, about $8,000 each (Billboard, MBW) | posted 091_moms_songs (2026-12-24) |

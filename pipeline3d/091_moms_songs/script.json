@@ -1,0 +1,14 @@
+[
+{"id":"hook","say":"Investors are buying your mom's favorite songs.","cap":"investors are buying *YOUR MOM'S* favorite songs","speed":1.02},
+{"id":"price","say":"For one point two billion dollars.","cap":"for *$1.2 BILLION*","pause":0.25,"speed":1.04},
+{"id":"co","say":"The company is called Reservoir. It represents over a hundred and fifty thousand songs.","cap":"the company is called *RESERVOIR* it represents over *150,000 SONGS*","pause":0.4},
+{"id":"names","say":"Joni Mitchell. Miles Davis. Sheryl Crow.","cap":"*JONI MITCHELL* *MILES DAVIS* *SHERYL CROW*","pause":0.35},
+{"id":"math","say":"Do the math. That's about eight thousand dollars a song.","cap":"do the math that's about *$8,000* a song","pause":0.4},
+{"id":"why","say":"Why would an investor want an old song? Because a song is like a tiny apartment. And everybody pays rent.","cap":"why would an investor want an *OLD SONG?* because a song is like a *TINY APARTMENT* and everybody pays *RENT*","pause":0.4},
+{"id":"radio","say":"On the radio? Rent.","cap":"on the radio? *RENT*","pause":0.3},
+{"id":"movie","say":"In a movie? Rent.","cap":"in a movie? *RENT*","pause":0.18},
+{"id":"ad","say":"In an ad for car insurance? Oh, big rent.","cap":"in an ad for car insurance? oh *BIG RENT*","pause":0.18},
+{"id":"life","say":"And in America, that can go on for seventy years after the songwriter dies.","cap":"and in America that can go on for *70 YEARS* after the songwriter *DIES*","pause":0.45},
+{"id":"who","say":"The buyers are two investment firms that already own a big piece of it. They expect to close in 2027.","cap":"the buyers are *TWO INVESTMENT FIRMS* that already own a big piece of it they expect to close in *2027*","pause":0.4},
+{"id":"free","say":"So next time that song gets stuck in your head? Relax. That one's still free.","cap":"so next time that song gets *STUCK IN YOUR HEAD?* relax that one's still *FREE*","pause":0.45}
+]
